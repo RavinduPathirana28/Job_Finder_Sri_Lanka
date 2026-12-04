@@ -1,116 +1,69 @@
 @import "tailwindcss";
 
+:root {
+  --positivus-lime: #B9FF66;
+  --positivus-lime-hover: #A8E55A;
+  --positivus-dark: #191A23;
+  --positivus-dark-hover: #2A2B35;
+  --positivus-grey: #F3F3F3;
+  --positivus-white: #FFFFFF;
+}
+
 @layer base {
   html {
-    font-size: 17px;
+    font-size: 16px;
+    scroll-behavior: smooth;
   }
 
   @media (min-width: 1024px) {
     html {
-      font-size: 18px;
+      font-size: 17px;
     }
   }
 
   body {
-    font-family: 'Inter', 'Noto Sans Sinhala', 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
-    background-color: #F1F6FF;
-    color: #172D50;
+    font-family: 'Space Grotesk', 'Noto Sans Sinhala', 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
+    background-color: #FFFFFF;
+    color: #191A23;
     min-height: 100vh;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
-  /* Custom Light Glass Scrollbars */
+  /* Positivus Crisp Scrollbars */
   ::-webkit-scrollbar {
     width: 8px;
     height: 8px;
   }
   ::-webkit-scrollbar-track {
-    background: #F1F6FF;
+    background: #F3F3F3;
   }
   ::-webkit-scrollbar-thumb {
-    background: #CBD5E1;
+    background: #191A23;
     border-radius: 9999px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #94A3B8;
+    background: #2A2B35;
   }
 }
 
-/* Subtle 3D and Glass utility animations */
+/* Subtle motion utilities */
 @keyframes floatSlow {
   0%, 100% {
-    transform: translateY(0px) rotate(0deg);
+    transform: translateY(0px);
   }
   50% {
-    transform: translateY(-8px) rotate(1deg);
+    transform: translateY(-6px);
   }
 }
 
 @keyframes floatReverse {
   0%, 100% {
-    transform: translateY(0px) rotate(0deg);
+    transform: translateY(0px);
   }
   50% {
-    transform: translateY(8px) rotate(-1deg);
+    transform: translateY(6px);
   }
-}
-
-@keyframes pulseGlow {
-  0%, 100% {
-    opacity: 0.6;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 0.9;
-    transform: scale(1.05);
-  }
-}
-
-/* Ambient Smoke & Ethereal Mist Animations */
-@keyframes smokeDrift1 {
-  0%, 100% {
-    transform: translate(0px, 0px) scale(1) rotate(0deg);
-    opacity: 0.55;
-  }
-  50% {
-    transform: translate(45px, -20px) scale(1.15) rotate(4deg);
-    opacity: 0.8;
-  }
-}
-
-@keyframes smokeDrift2 {
-  0%, 100% {
-    transform: translate(0px, 0px) scale(1.1) rotate(0deg);
-    opacity: 0.45;
-  }
-  50% {
-    transform: translate(-40px, 25px) scale(0.95) rotate(-5deg);
-    opacity: 0.75;
-  }
-}
-
-@keyframes smokeDrift3 {
-  0%, 100% {
-    transform: translate(0px, 0px) scale(1);
-    opacity: 0.5;
-  }
-  50% {
-    transform: translate(30px, 35px) scale(1.2) rotate(3deg);
-    opacity: 0.85;
-  }
-}
-
-.animate-smoke-1 {
-  animation: smokeDrift1 14s ease-in-out infinite;
-}
-
-.animate-smoke-2 {
-  animation: smokeDrift2 18s ease-in-out infinite;
-}
-
-.animate-smoke-3 {
-  animation: smokeDrift3 22s ease-in-out infinite;
 }
 
 @keyframes loaderSlide {
@@ -123,29 +76,20 @@
 }
 
 .animate-float {
-  animation: floatSlow 6s ease-in-out infinite;
+  animation: floatSlow 5.5s ease-in-out infinite;
 }
 
 .animate-float-reverse {
-  animation: floatReverse 7s ease-in-out infinite;
-}
-
-.animate-pulse-glow {
-  animation: pulseGlow 4s ease-in-out infinite;
+  animation: floatReverse 6.5s ease-in-out infinite;
 }
 
 .animate-loader-slide {
   animation: loaderSlide 1.3s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
 
-/* Accessibility: Respect prefers-reduced-motion */
 @media (prefers-reduced-motion: reduce) {
   .animate-float,
-  .animate-float-reverse,
-  .animate-pulse-glow,
-  .animate-smoke-1,
-  .animate-smoke-2,
-  .animate-smoke-3 {
+  .animate-float-reverse {
     animation: none !important;
   }
   .animate-loader-slide {
@@ -155,28 +99,89 @@
   }
 }
 
-/* Glass Card Styling Helpers */
+/* Positivus Design System Primitives */
+.positivus-card {
+  background-color: #FFFFFF;
+  border: 1px solid #191A23;
+  border-radius: 32px;
+  box-shadow: 0 5px 0 0 #191A23;
+}
+
+.positivus-card-grey {
+  background-color: #F3F3F3;
+  border: 1px solid #191A23;
+  border-radius: 32px;
+  box-shadow: 0 5px 0 0 #191A23;
+}
+
+.positivus-card-lime {
+  background-color: #B9FF66;
+  border: 1px solid #191A23;
+  border-radius: 32px;
+  box-shadow: 0 5px 0 0 #191A23;
+}
+
+.positivus-card-dark {
+  background-color: #191A23;
+  color: #FFFFFF;
+  border: 1px solid #191A23;
+  border-radius: 32px;
+  box-shadow: 0 5px 0 0 #000000;
+}
+
+.positivus-card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.positivus-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 0 #191A23;
+}
+
+.positivus-label-lime {
+  display: inline-block;
+  background-color: #B9FF66;
+  color: #191A23;
+  padding: 2px 10px;
+  border-radius: 7px;
+  font-weight: 700;
+}
+
+.positivus-label-white {
+  display: inline-block;
+  background-color: #FFFFFF;
+  color: #191A23;
+  padding: 2px 10px;
+  border-radius: 7px;
+  font-weight: 700;
+}
+
+.positivus-label-dark {
+  display: inline-block;
+  background-color: #191A23;
+  color: #FFFFFF;
+  padding: 2px 10px;
+  border-radius: 7px;
+  font-weight: 700;
+}
+
+/* Harmonize existing glass-card / glass-pill classes across inner pages to Positivus geometry */
 .glass-card {
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.9);
-  box-shadow: 0 12px 35px -8px rgba(30, 64, 175, 0.08), 0 2px 6px rgba(30, 64, 175, 0.03);
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #191A23;
+  box-shadow: 0 5px 0 0 #191A23;
 }
 
 .glass-card-hover {
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .glass-card-hover:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 20px 45px -10px rgba(30, 64, 175, 0.14), 0 4px 12px rgba(30, 64, 175, 0.05);
-  border-color: rgba(57, 119, 232, 0.35);
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 0 #191A23;
 }
 
 .glass-pill {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.8);
+  background: #F3F3F3;
+  border: 1px solid #191A23;
 }

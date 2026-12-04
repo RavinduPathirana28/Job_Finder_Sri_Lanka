@@ -234,7 +234,7 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
   return (
     <div className="space-y-8 py-2">
       <div>
-        <h1 className="text-3xl font-black text-[#172D50] tracking-tight">
+        <h1 className="text-3xl font-black text-[#191A23] tracking-tight">
           {t.oppPageTitle}
         </h1>
         <p className="text-sm text-slate-500 font-medium mt-1">
@@ -249,30 +249,30 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
       )}
 
       {/* Main Opportunity Ingestion Card */}
-      <div className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 sm:p-8 shadow-[0_15px_45px_rgba(30,64,175,0.06)] space-y-6">
+      <div className="rounded-3xl bg-white border border-[#191A23] p-6 sm:p-8 shadow-[0_5px_0_0_#191A23] space-y-6">
         {/* Input Method Switcher Tabs */}
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-sky-100 pb-5">
-          <div className="inline-flex p-1 rounded-full bg-sky-50 border border-sky-200 shadow-inner">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#191A23] pb-5">
+          <div className="inline-flex p-1 rounded-full bg-[#F3F3F3] border border-[#191A23] shadow-inner">
             <button
               type="button"
               onClick={() => setActiveInputTab('paste')}
               className={`inline-flex items-center gap-2 px-5 py-2 rounded-full text-xs font-bold transition-all cursor-pointer min-h-[40px] ${activeInputTab === 'paste'
-                ? 'bg-white text-[#172D50] border border-sky-100 shadow-sm'
+                ? 'bg-white text-[#191A23] border border-[#191A23] shadow-sm'
                 : 'text-slate-500 hover:text-slate-800'
                 }`}
             >
-              <FileText className="w-3.5 h-3.5 text-[#3977E8]" />
+              <FileText className="w-3.5 h-3.5 text-[#191A23]" />
               <span>{t.tabPasteJD}</span>
             </button>
             <button
               type="button"
               onClick={() => setActiveInputTab('url')}
               className={`inline-flex items-center gap-2 px-5 py-2 rounded-full text-xs font-bold transition-all cursor-pointer min-h-[40px] ${activeInputTab === 'url'
-                ? 'bg-white text-[#172D50] border border-sky-100 shadow-sm'
+                ? 'bg-white text-[#191A23] border border-[#191A23] shadow-sm'
                 : 'text-slate-500 hover:text-slate-800'
                 }`}
             >
-              <Globe className="w-3.5 h-3.5 text-[#3977E8]" />
+              <Globe className="w-3.5 h-3.5 text-[#191A23]" />
               <span>{t.tabImportUrl}</span>
             </button>
           </div>
@@ -288,7 +288,7 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
                 aria-label={voice.isListening ? t.voiceStop : `${t.micBtn} (${voice.activeLanguageCode})`}
                 className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-extrabold transition-all min-h-[42px] cursor-pointer shadow-sm ${voice.isListening
                   ? 'bg-rose-600 hover:bg-rose-700 text-white animate-pulse ring-4 ring-rose-200 shadow-md'
-                  : 'bg-sky-50 hover:bg-sky-100 text-[#3977E8] border border-sky-200/80'
+                  : 'bg-[#F3F3F3] hover:bg-sky-100 text-[#191A23] border border-[#191A23]'
                   } ${!voice.isSupported ? 'opacity-50 cursor-not-allowed' : ''}`}
               >
                 {voice.isListening ? (
@@ -298,9 +298,9 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
                   </>
                 ) : (
                   <>
-                    <Mic className="w-3.5 h-3.5 text-[#3977E8]" />
+                    <Mic className="w-3.5 h-3.5 text-[#191A23]" />
                     <span>{t.voiceStart}</span>
-                    <span className="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded-full bg-white text-[#3977E8] border border-sky-200 shadow-xs">
+                    <span className="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded-full bg-white text-[#191A23] border border-[#191A23] shadow-xs">
                       {language}
                     </span>
                   </>
@@ -403,20 +403,20 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
               value={pastedJD}
               onChange={(e) => setPastedJD(e.target.value)}
               placeholder={t.placeholderJD}
-              className="w-full rounded-2xl bg-slate-50/70 border border-slate-200 px-4 py-3 text-sm text-[#172D50] placeholder-slate-400 focus:bg-white focus:ring-4 focus:ring-sky-100 focus:border-[#3977E8] transition-all font-medium leading-relaxed"
+              className="w-full rounded-2xl bg-slate-50/70 border border-slate-200 px-4 py-3 text-sm text-[#191A23] placeholder-slate-400 focus:bg-white focus:ring-4 focus:ring-sky-100 focus:border-[#191A23] transition-all font-medium leading-relaxed"
             />
 
             {/* Privacy & Fallback Disclosures */}
             <div className="flex flex-wrap items-center justify-between gap-1 text-[11px] text-slate-500 font-medium">
               <span className="leading-snug">{t.voicePrivacyNotice}</span>
-              <span className="text-[#3977E8] font-bold">{t.voiceTypeFallback}</span>
+              <span className="text-[#191A23] font-bold">{t.voiceTypeFallback}</span>
             </div>
 
             <button
               type="button"
               disabled={busy || !pastedJD.trim()}
               onClick={() => handleAnalyze()}
-              className="inline-flex items-center gap-2 bg-gradient-to-r from-[#3977E8] to-[#2563EB] hover:from-blue-600 hover:to-blue-700 disabled:opacity-50 text-white font-extrabold px-8 py-3.5 rounded-full text-sm cursor-pointer min-h-[46px] shadow-lg shadow-blue-500/25 transition-all active:scale-98"
+              className="inline-flex items-center gap-2 bg-[#191A23] hover:bg-[#2A2B35] disabled:opacity-50 text-white font-extrabold px-8 py-3.5 rounded-full text-sm cursor-pointer min-h-[46px] shadow-lg shadow-[0_3px_0_0_#B9FF66] transition-all active:scale-98"
             >
               <Sparkles className="w-4 h-4" />
               <span>{busy ? t.analyzingBtn : t.analyzeBtn}</span>
@@ -426,7 +426,7 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
           /* Option B: Import Public Job URL */
           <form onSubmit={handleImportUrl} className="space-y-4">
             <div className="space-y-1.5">
-              <label htmlFor="import-url-input" className="text-xs font-bold text-[#172D50]">
+              <label htmlFor="import-url-input" className="text-xs font-bold text-[#191A23]">
                 {t.importUrlLabel}
               </label>
               <input
@@ -439,7 +439,7 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
                   if (urlError) setUrlError(null);
                 }}
                 placeholder={t.importUrlPlaceholder}
-                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200 px-4 py-3 text-sm text-[#172D50] placeholder-slate-400 focus:bg-white focus:ring-4 focus:ring-sky-100 focus:border-[#3977E8] transition-all font-mono font-medium"
+                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200 px-4 py-3 text-sm text-[#191A23] placeholder-slate-400 focus:bg-white focus:ring-4 focus:ring-sky-100 focus:border-[#191A23] transition-all font-mono font-medium"
               />
             </div>
 
@@ -457,7 +457,7 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
               <button
                 type="submit"
                 disabled={importingUrl || !importUrlInput.trim()}
-                className="inline-flex items-center gap-2 bg-gradient-to-r from-[#3977E8] to-[#2563EB] hover:from-blue-600 hover:to-blue-700 disabled:opacity-50 text-white font-extrabold px-8 py-3.5 rounded-full text-sm cursor-pointer min-h-[46px] shadow-lg shadow-blue-500/25 transition-all active:scale-98"
+                className="inline-flex items-center gap-2 bg-[#191A23] hover:bg-[#2A2B35] disabled:opacity-50 text-white font-extrabold px-8 py-3.5 rounded-full text-sm cursor-pointer min-h-[46px] shadow-lg shadow-[0_3px_0_0_#B9FF66] transition-all active:scale-98"
               >
                 {importingUrl ? (
                   <>
@@ -481,16 +481,16 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
       </div>
 
       {analysis && (
-        <div className="rounded-3xl bg-white/95 backdrop-blur-xl border border-sky-200 p-6 sm:p-8 shadow-[0_15px_45px_rgba(30,64,175,0.08)] space-y-6">
+        <div className="rounded-3xl bg-white/95 backdrop-blur-xl border border-[#191A23] p-6 sm:p-8 shadow-[0_5px_0_0_#191A23] space-y-6">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>
-              <h2 className="font-black text-[#172D50] text-lg">{t.oppSummaryTitle}</h2>
+              <h2 className="font-black text-[#191A23] text-lg">{t.oppSummaryTitle}</h2>
             </div>
             <button
               type="button"
               disabled={busy}
               onClick={handleStartMission}
-              className="inline-flex items-center gap-2 bg-gradient-to-r from-[#3977E8] to-[#2563EB] hover:from-blue-600 hover:to-blue-700 text-white font-extrabold px-7 py-3 rounded-full text-xs sm:text-sm shadow-md shadow-blue-500/20 transition-all min-h-[44px]"
+              className="inline-flex items-center gap-2 bg-[#191A23] hover:bg-[#2A2B35] text-white font-extrabold px-7 py-3 rounded-full text-xs sm:text-sm shadow-md shadow-[0_3px_0_0_#B9FF66] transition-all min-h-[44px]"
             >
               <Sparkles className="w-4 h-4" />
               <span>{t.generateMissionBtn}</span>
@@ -499,7 +499,7 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
 
           <div className="grid md:grid-cols-2 gap-5">
             <div className="bg-slate-50/80 rounded-2xl p-5 border border-slate-100 space-y-2">
-              <div className="text-xs font-bold text-[#3977E8] uppercase tracking-wider mb-2">{t.skillGapsTitle}</div>
+              <div className="text-xs font-bold text-[#191A23] uppercase tracking-wider mb-2">{t.skillGapsTitle}</div>
               <div className="flex flex-wrap gap-2">
                 {analysis.skill_gaps.map((s) => (
                   <span
@@ -513,7 +513,7 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
             </div>
 
             <div className="bg-slate-50/80 rounded-2xl p-5 border border-slate-100 space-y-2">
-              <div className="text-xs font-bold text-[#3977E8] uppercase tracking-wider mb-2">
+              <div className="text-xs font-bold text-[#191A23] uppercase tracking-wider mb-2">
                 {t.eligibilityTitle}
               </div>
               <ul className="text-xs text-slate-600 space-y-1.5 list-disc pl-4 font-medium">
@@ -535,8 +535,8 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
       <div className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="space-y-1">
-            <div className="flex items-center gap-2 font-black text-[#172D50] text-lg">
-              <Briefcase className="w-5 h-5 text-[#3977E8]" />
+            <div className="flex items-center gap-2 font-black text-[#191A23] text-lg">
+              <Briefcase className="w-5 h-5 text-[#191A23]" />
               <span>
                 {profile
                   ? `Recommended Jobs for ${profile.display_name}'s Skills (${opportunities.length})`
@@ -555,7 +555,7 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
                   </span>
                 ))}
                 <span className="text-slate-400">·</span>
-                <span className="text-[#3977E8] font-bold">{profile.career_goal}</span>
+                <span className="text-[#191A23] font-bold">{profile.career_goal}</span>
               </div>
             )}
           </div>
@@ -565,7 +565,7 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
               type="button"
               disabled={crawlingWeb}
               onClick={() => void loadOpportunities(true)}
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-sky-50 hover:bg-sky-100 text-[#3977E8] border border-sky-200 text-xs font-extrabold cursor-pointer min-h-[40px] transition-all shadow-xs disabled:opacity-50"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#F3F3F3] hover:bg-sky-100 text-[#191A23] border border-[#191A23] text-xs font-extrabold cursor-pointer min-h-[40px] transition-all shadow-xs disabled:opacity-50"
             >
               <RefreshCw className={`w-3.5 h-3.5 ${crawlingWeb ? 'animate-spin' : ''}`} />
               <span>{crawlingWeb ? 'Crawling Web for Your Skills...' : 'Re-Crawl Web for My Skills'}</span>
@@ -574,14 +574,14 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
         </div>
 
         {!activeProfileId && (
-          <div className="rounded-3xl bg-white/90 border border-sky-100 p-8 text-center space-y-3">
-            <p className="text-sm font-bold text-[#172D50]">
+          <div className="rounded-3xl bg-white/90 border border-[#191A23] p-8 text-center space-y-3">
+            <p className="text-sm font-bold text-[#191A23]">
               Create or load your learner profile to crawl & view jobs matched to your specific skills.
             </p>
             <button
               type="button"
               onClick={() => navigate('/onboarding')}
-              className="inline-flex items-center gap-2 bg-gradient-to-r from-[#3977E8] to-[#2563EB] text-white px-6 py-2.5 rounded-full font-extrabold text-xs cursor-pointer"
+              className="inline-flex items-center gap-2 bg-[#191A23] text-white px-6 py-2.5 rounded-full font-extrabold text-xs cursor-pointer"
             >
               <span>Go to Onboarding</span>
             </button>
@@ -596,13 +596,13 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
             return (
               <div
                 key={opp.id}
-                className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100 p-6 shadow-[0_10px_30px_rgba(30,64,175,0.05)] flex flex-col justify-between gap-4 hover:border-sky-300 hover:shadow-[0_16px_40px_rgba(30,64,175,0.1)] transition-all"
+                className="rounded-3xl bg-white border border-[#191A23] p-6 shadow-[0_5px_0_0_#191A23] flex flex-col justify-between gap-4 hover:border-[#191A23] hover:shadow-[0_5px_0_0_#191A23] transition-all"
               >
                 <div className="space-y-2.5">
                   <div className="flex items-start justify-between gap-2">
-                    <h3 className="font-extrabold text-[#172D50] text-base leading-snug">{opp.title}</h3>
+                    <h3 className="font-extrabold text-[#191A23] text-base leading-snug">{opp.title}</h3>
                   </div>
-                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#3977E8] font-bold">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#191A23] font-bold">
                     <span>
                       {opp.organization || t.curatedOrg} · {opp.district_or_remote} · {opp.category}
                     </span>
@@ -627,7 +627,7 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
                           key={s}
                           className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold border ${isMatched
                             ? 'bg-emerald-50 text-emerald-800 border-emerald-200 font-bold'
-                            : 'bg-sky-50 text-slate-700 border-sky-100'
+                            : 'bg-[#F3F3F3] text-slate-700 border-[#191A23]'
                             }`}
                         >
                           {isMatched ? `✓ ${s}` : s}
@@ -641,7 +641,7 @@ export const OpportunitiesPage: React.FC<OpportunitiesPageProps> = ({
                   type="button"
                   disabled={busy}
                   onClick={() => handleAnalyze(opp.id)}
-                  className="w-full py-2.5 rounded-full border border-sky-200 bg-sky-50 hover:bg-[#3977E8] hover:text-white text-[#3977E8] text-xs font-bold cursor-pointer min-h-[44px] transition-all shadow-xs"
+                  className="w-full py-2.5 rounded-full border border-[#191A23] bg-[#F3F3F3] hover:bg-[#191A23] hover:text-white text-[#191A23] text-xs font-bold cursor-pointer min-h-[44px] transition-all shadow-xs"
                 >
                   {t.analyzeAndBuildBtn}
                 </button>

@@ -40,11 +40,11 @@ export const PassportPage: React.FC<PassportPageProps> = ({
 
   if (!profile) {
     return (
-      <div className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100 p-8 sm:p-12 text-center space-y-4 shadow-[0_15px_45px_rgba(30,64,175,0.06)]">
-        <h2 className="text-2xl font-black text-[#172D50]">{t.noPassportTitle}</h2>
+      <div className="rounded-3xl bg-white border border-[#191A23] p-8 sm:p-12 text-center space-y-4 shadow-[0_5px_0_0_#191A23]">
+        <h2 className="text-2xl font-black text-[#191A23]">{t.noPassportTitle}</h2>
         <Link
           to="/onboarding"
-          className="inline-block bg-gradient-to-r from-[#3977E8] to-[#2563EB] text-white px-7 py-3.5 rounded-full font-extrabold text-sm shadow-lg shadow-blue-500/25 hover:from-blue-600 hover:to-blue-700 min-h-[46px]"
+          className="inline-block bg-[#191A23] text-white px-7 py-3.5 rounded-full font-extrabold text-sm shadow-lg shadow-[0_3px_0_0_#B9FF66] hover:bg-[#2A2B35] min-h-[46px]"
         >
           {t.createProfileBtnSmall}
         </Link>
@@ -64,13 +64,13 @@ export const PassportPage: React.FC<PassportPageProps> = ({
   return (
     <div className="space-y-8 py-2">
       {/* Header Banner */}
-      <div className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 sm:p-8 shadow-[0_12px_35px_rgba(30,64,175,0.06)] flex flex-wrap items-center justify-between gap-4">
+      <div className="rounded-3xl bg-white border border-[#191A23] p-6 sm:p-8 shadow-[0_5px_0_0_#191A23] flex flex-wrap items-center justify-between gap-4">
         <div>
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-xs font-bold uppercase tracking-wider text-[#3977E8]">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F3F3F3] border border-[#191A23] text-xs font-bold uppercase tracking-wider text-[#191A23]">
             <Award className="w-3.5 h-3.5" />
             <span>{t.skillPassport}</span>
           </div>
-          <h1 className="text-3xl font-black text-[#172D50] mt-2 tracking-tight">
+          <h1 className="text-3xl font-black text-[#191A23] mt-2 tracking-tight">
             {profile.display_name} · {profile.district}
           </h1>
         </div>
@@ -85,19 +85,19 @@ export const PassportPage: React.FC<PassportPageProps> = ({
         </button>
       </div>
 
-      {loading && <div className="text-sm text-[#3977E8] font-bold animate-pulse">{t.loadingPortfolio}</div>}
+      {loading && <div className="text-sm text-[#191A23] font-bold animate-pulse">{t.loadingPortfolio}</div>}
 
       {passport && (
         <div className="grid lg:grid-cols-2 gap-8">
           {/* Skill Passport Section */}
-          <div className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 sm:p-8 shadow-[0_12px_35px_rgba(30,64,175,0.06)] space-y-6">
+          <div className="rounded-3xl bg-white border border-[#191A23] p-6 sm:p-8 shadow-[0_5px_0_0_#191A23] space-y-6">
             <div>
-              <h2 className="font-black text-[#172D50] text-xl">{t.demonstratedTitle}</h2>
+              <h2 className="font-black text-[#191A23] text-xl">{t.demonstratedTitle}</h2>
               <p className="text-sm text-slate-600 font-medium mt-1 leading-relaxed">{passport.portfolio_summary}</p>
             </div>
 
             <div>
-              <div className="text-xs font-bold uppercase tracking-wider text-[#3977E8] mb-2">
+              <div className="text-xs font-bold uppercase tracking-wider text-[#191A23] mb-2">
                 {t.demonstratedSkillsLabel}
               </div>
               <div className="flex flex-wrap gap-2">
@@ -136,17 +136,17 @@ export const PassportPage: React.FC<PassportPageProps> = ({
             )}
 
             <div className="space-y-2.5 pt-2">
-              <div className="text-xs font-bold uppercase tracking-wider text-[#3977E8]">
+              <div className="text-xs font-bold uppercase tracking-wider text-[#191A23]">
                 {t.completedMissionsTitle} ({passport.completed_missions.length})
               </div>
               {passport.completed_missions.length > 0 ? (
                 passport.completed_missions.map((m) => (
                   <div
                     key={`${m.mission_id}-${m.completed_at}`}
-                    className="p-3.5 rounded-2xl bg-slate-50/80 border border-slate-100 flex items-center justify-between gap-3 text-sm hover:border-sky-300 hover:bg-sky-50/30 transition-all"
+                    className="p-3.5 rounded-2xl bg-slate-50/80 border border-slate-100 flex items-center justify-between gap-3 text-sm hover:border-[#191A23] hover:bg-[#F3F3F3]/30 transition-all"
                   >
                     <div>
-                      <div className="font-extrabold text-[#172D50]">{m.title}</div>
+                      <div className="font-extrabold text-[#191A23]">{m.title}</div>
                       <div className="text-xs text-slate-500 font-medium mt-0.5">
                         {m.is_remedial ? 'Remedial' : m.difficulty} ·{' '}
                         {new Date(m.completed_at).toLocaleDateString()}
@@ -172,16 +172,16 @@ export const PassportPage: React.FC<PassportPageProps> = ({
 
           {/* Career Progression Plan */}
           {progress && (
-            <div className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 sm:p-8 shadow-[0_12px_35px_rgba(30,64,175,0.06)] space-y-6">
+            <div className="rounded-3xl bg-white border border-[#191A23] p-6 sm:p-8 shadow-[0_5px_0_0_#191A23] space-y-6">
               <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-[#3977E8] to-[#50BFE8] text-white flex items-center justify-center shadow-md shadow-sky-500/20">
+                <div className="w-8 h-8 rounded-xl bg-[#191A23] text-white flex items-center justify-center shadow-md shadow-sky-500/20">
                   <Compass className="w-4 h-4" />
                 </div>
-                <h2 className="font-black text-[#172D50] text-xl">{t.careerProgression}</h2>
+                <h2 className="font-black text-[#191A23] text-xl">{t.careerProgression}</h2>
               </div>
 
-              <div className="p-4 rounded-2xl bg-sky-50 border border-sky-200 text-sm text-[#172D50] leading-relaxed font-medium">
-                <div className="text-[11px] font-black uppercase tracking-wider text-[#3977E8] mb-1">
+              <div className="p-4 rounded-2xl bg-[#F3F3F3] border border-[#191A23] text-sm text-[#191A23] leading-relaxed font-medium">
+                <div className="text-[11px] font-black uppercase tracking-wider text-[#191A23] mb-1">
                   {t.learningReadiness}
                 </div>
                 {progress.learning_readiness}
@@ -192,20 +192,20 @@ export const PassportPage: React.FC<PassportPageProps> = ({
               </p>
 
               <div className="space-y-2.5">
-                <div className="text-xs font-bold uppercase tracking-wider text-[#3977E8]">{t.recommendedNextSteps}</div>
+                <div className="text-xs font-bold uppercase tracking-wider text-[#191A23]">{t.recommendedNextSteps}</div>
                 {progress.recommended_next_steps.map((step) => (
                   <div
                     key={step.title}
                     className="p-3.5 rounded-2xl bg-slate-50 border border-slate-100 space-y-0.5"
                   >
-                    <div className="font-extrabold text-sm text-[#172D50]">{step.title}</div>
+                    <div className="font-extrabold text-sm text-[#191A23]">{step.title}</div>
                     <p className="text-xs text-slate-500 leading-relaxed font-medium">{step.description}</p>
                   </div>
                 ))}
               </div>
 
               <div>
-                <div className="text-xs font-bold uppercase tracking-wider text-[#3977E8] mb-2">
+                <div className="text-xs font-bold uppercase tracking-wider text-[#191A23] mb-2">
                   {t.educationPathways}
                 </div>
                 <ul className="text-xs text-slate-600 list-disc pl-5 space-y-1.5 leading-relaxed font-medium">
@@ -216,7 +216,7 @@ export const PassportPage: React.FC<PassportPageProps> = ({
               </div>
 
               <div className="space-y-2.5">
-                <div className="text-xs font-bold uppercase tracking-wider text-[#3977E8]">
+                <div className="text-xs font-bold uppercase tracking-wider text-[#191A23]">
                   {t.matchedOpportunities}
                 </div>
                 {progress.recommended_opportunities.map((opp) => (
@@ -225,7 +225,7 @@ export const PassportPage: React.FC<PassportPageProps> = ({
                     className="p-3.5 rounded-2xl border border-slate-100 bg-slate-50/70 flex items-center justify-between gap-3"
                   >
                     <div>
-                      <div className="font-extrabold text-xs sm:text-sm text-[#172D50]">{opp.title}</div>
+                      <div className="font-extrabold text-xs sm:text-sm text-[#191A23]">{opp.title}</div>
                       <div className="text-[11px] text-slate-500 font-medium">{opp.district_or_remote}</div>
                     </div>
                   </div>

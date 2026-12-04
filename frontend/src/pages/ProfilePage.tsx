@@ -69,11 +69,11 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
   if (!profile) {
     return (
       <div className="max-w-xl mx-auto py-12 text-center space-y-6">
-        <div className="w-16 h-16 rounded-3xl bg-sky-50 border border-sky-100 text-[#3977E8] flex items-center justify-center mx-auto shadow-md">
+        <div className="w-16 h-16 rounded-3xl bg-[#F3F3F3] border border-[#191A23] text-[#191A23] flex items-center justify-center mx-auto shadow-md">
           <User className="w-8 h-8" />
         </div>
         <div className="space-y-2">
-          <h1 className="text-2xl font-black text-[#172D50]">No Active Profile Found</h1>
+          <h1 className="text-2xl font-black text-[#191A23]">No Active Profile Found</h1>
           <p className="text-sm text-slate-500 max-w-md mx-auto font-medium">
             You are not currently logged in. Please log in or create an account to view your learner profile, missions, and skill passport.
           </p>
@@ -81,14 +81,14 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
         <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
           <Link
             to="/onboarding?mode=login"
-            className="inline-flex items-center gap-2 bg-gradient-to-r from-[#3977E8] to-[#2563EB] hover:from-blue-600 hover:to-blue-700 text-white font-extrabold px-6 py-3 rounded-full text-sm shadow-md shadow-blue-500/20 transition-all cursor-pointer"
+            className="inline-flex items-center gap-2 bg-[#191A23] hover:bg-[#2A2B35] text-white font-extrabold px-6 py-3 rounded-full text-sm shadow-md shadow-[0_3px_0_0_#B9FF66] transition-all cursor-pointer"
           >
             <User className="w-4 h-4" />
             <span>Log In to Account</span>
           </Link>
           <Link
             to="/onboarding?mode=register"
-            className="inline-flex items-center gap-2 bg-white hover:bg-slate-50 text-[#172D50] font-bold px-6 py-3 rounded-full border border-sky-200/80 text-sm shadow-sm transition-all cursor-pointer"
+            className="inline-flex items-center gap-2 bg-white hover:bg-slate-50 text-[#191A23] font-bold px-6 py-3 rounded-full border border-[#191A23] text-sm shadow-sm transition-all cursor-pointer"
           >
             <span>Create New Account</span>
           </Link>
@@ -115,23 +115,23 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
   return (
     <div className="max-w-4xl mx-auto space-y-8 py-2">
       {/* Profile Header Hero Card */}
-      <section className="relative rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 sm:p-8 md:p-10 shadow-[0_15px_40px_rgba(30,64,175,0.06)] overflow-hidden">
+      <section className="relative rounded-3xl bg-white border border-[#191A23] p-6 sm:p-8 md:p-10 shadow-[0_5px_0_0_#191A23] overflow-hidden">
         <div className="absolute top-0 right-0 w-80 h-80 bg-sky-200/20 rounded-full blur-3xl pointer-events-none -z-10" />
 
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <div className="flex items-center gap-5">
             {/* Avatar Pill */}
-            <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-3xl bg-gradient-to-tr from-[#3977E8] via-blue-600 to-indigo-700 text-white font-black text-2xl sm:text-3xl flex items-center justify-center shadow-lg shadow-sky-500/25 border-2 border-white shrink-0">
+            <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-3xl bg-gradient-to-tr from-[#3977E8] via-blue-600 to-indigo-700 text-white font-black text-2xl sm:text-3xl flex items-center justify-center shadow-lg shadow-[0_3px_0_0_#B9FF66] border-2 border-white shrink-0">
               {initials || <User className="w-10 h-10" />}
             </div>
 
             <div className="space-y-1.5">
               <div className="flex flex-wrap items-center gap-2">
-                <h1 className="text-2xl sm:text-3xl font-black text-[#172D50] tracking-tight">
+                <h1 className="text-2xl sm:text-3xl font-black text-[#191A23] tracking-tight">
                   {profile.display_name}
                 </h1>
                 {profile.username && (
-                  <span className="px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-blue-50 text-[#3977E8] border border-blue-200">
+                  <span className="px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-[#B9FF66]/40 text-[#191A23] border border-[#191A23]">
                     @{profile.username}
                   </span>
                 )}
@@ -140,7 +140,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
               <div className="flex flex-wrap items-center gap-2.5 text-xs text-slate-500 font-medium">
                 {profile.email && (
                   <span className="inline-flex items-center gap-1 text-slate-600">
-                    <Mail className="w-3.5 h-3.5 text-[#3977E8]" />
+                    <Mail className="w-3.5 h-3.5 text-[#191A23]" />
                     <span>{profile.email}</span>
                   </span>
                 )}
@@ -158,7 +158,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
 
               {profile.age_group && (
                 <div className="flex flex-wrap items-center gap-2 pt-1">
-                  <span className="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sky-50 text-[#3977E8] border border-sky-200 font-mono">
+                  <span className="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#F3F3F3] text-[#191A23] border border-[#191A23] font-mono">
                     {profile.age_group} yrs
                   </span>
                 </div>
@@ -183,13 +183,13 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
       {/* Main Details Grid */}
       <div className="grid md:grid-cols-2 gap-6">
         {/* Education & Learning Context */}
-        <section className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 sm:p-7 shadow-[0_10px_30px_rgba(30,64,175,0.05)] space-y-4">
-          <div className="flex items-center gap-2.5 border-b border-sky-100 pb-3">
-            <div className="w-8 h-8 rounded-xl bg-blue-50 text-[#3977E8] flex items-center justify-center border border-blue-200">
+        <section className="rounded-3xl bg-white border border-[#191A23] p-6 sm:p-7 shadow-[0_5px_0_0_#191A23] space-y-4">
+          <div className="flex items-center gap-2.5 border-b border-[#191A23] pb-3">
+            <div className="w-8 h-8 rounded-xl bg-[#B9FF66]/40 text-[#191A23] flex items-center justify-center border border-[#191A23]">
               <GraduationCap className="w-4 h-4" />
             </div>
             <div>
-              <h2 className="text-base font-extrabold text-[#172D50]">Education & Learning Context</h2>
+              <h2 className="text-base font-extrabold text-[#191A23]">Education & Learning Context</h2>
               <p className="text-[11px] text-slate-500 font-medium">Academic background & localization</p>
             </div>
           </div>
@@ -197,10 +197,10 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
           <div className="space-y-3 text-xs">
             <div className="flex items-center justify-between py-1.5 border-b border-slate-100">
               <span className="text-slate-500 font-medium flex items-center gap-1.5">
-                <BookOpen className="w-3.5 h-3.5 text-[#3977E8]" />
+                <BookOpen className="w-3.5 h-3.5 text-[#191A23]" />
                 <span>Education Level</span>
               </span>
-              <span className="font-extrabold text-[#172D50]">
+              <span className="font-extrabold text-[#191A23]">
                 {EDUCATION_LABELS[profile.education_level] || profile.education_level}
               </span>
             </div>
@@ -211,7 +211,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
                   <Cpu className="w-3.5 h-3.5 text-indigo-500" />
                   <span>A/L Stream</span>
                 </span>
-                <span className="font-extrabold text-[#172D50]">{profile.al_stream}</span>
+                <span className="font-extrabold text-[#191A23]">{profile.al_stream}</span>
               </div>
             )}
 
@@ -220,7 +220,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
                 <Globe2 className="w-3.5 h-3.5 text-teal-600" />
                 <span>Preferred Language</span>
               </span>
-              <span className="font-extrabold text-[#172D50] uppercase font-mono">
+              <span className="font-extrabold text-[#191A23] uppercase font-mono">
                 {profile.preferred_language === 'en'
                   ? 'English'
                   : profile.preferred_language === 'si'
@@ -234,19 +234,19 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
                 <MapPin className="w-3.5 h-3.5 text-rose-500" />
                 <span>District / Region</span>
               </span>
-              <span className="font-extrabold text-[#172D50]">{profile.district}</span>
+              <span className="font-extrabold text-[#191A23]">{profile.district}</span>
             </div>
           </div>
         </section>
 
         {/* Device & Connectivity Constraints */}
-        <section className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 sm:p-7 shadow-[0_10px_30px_rgba(30,64,175,0.05)] space-y-4">
-          <div className="flex items-center gap-2.5 border-b border-sky-100 pb-3">
+        <section className="rounded-3xl bg-white border border-[#191A23] p-6 sm:p-7 shadow-[0_5px_0_0_#191A23] space-y-4">
+          <div className="flex items-center gap-2.5 border-b border-[#191A23] pb-3">
             <div className="w-8 h-8 rounded-xl bg-cyan-50 text-[#50BFE8] flex items-center justify-center border border-cyan-200">
               <Laptop className="w-4 h-4" />
             </div>
             <div>
-              <h2 className="text-base font-extrabold text-[#172D50]">Device & Connectivity</h2>
+              <h2 className="text-base font-extrabold text-[#191A23]">Device & Connectivity</h2>
               <p className="text-[11px] text-slate-500 font-medium">Your learning device & study schedule</p>
             </div>
           </div>
@@ -254,10 +254,10 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
           <div className="space-y-3 text-xs">
             <div className="flex items-center justify-between py-1.5 border-b border-slate-100">
               <span className="text-slate-500 font-medium flex items-center gap-1.5">
-                <Smartphone className="w-3.5 h-3.5 text-[#3977E8]" />
+                <Smartphone className="w-3.5 h-3.5 text-[#191A23]" />
                 <span>Primary Device</span>
               </span>
-              <span className="font-extrabold text-[#172D50]">
+              <span className="font-extrabold text-[#191A23]">
                 {DEVICE_LABELS[profile.available_device] || profile.available_device}
               </span>
             </div>
@@ -267,7 +267,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
                 <Wifi className="w-3.5 h-3.5 text-emerald-600" />
                 <span>Internet Access</span>
               </span>
-              <span className="font-extrabold text-[#172D50]">
+              <span className="font-extrabold text-[#191A23]">
                 {INTERNET_LABELS[profile.internet_availability] || profile.internet_availability}
               </span>
             </div>
@@ -277,17 +277,17 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
                 <Calendar className="w-3.5 h-3.5 text-indigo-500" />
                 <span>Available Weekly Hours</span>
               </span>
-              <span className="font-extrabold text-[#172D50]">{profile.weekly_hours} hrs / week</span>
+              <span className="font-extrabold text-[#191A23]">{profile.weekly_hours} hrs / week</span>
             </div>
           </div>
         </section>
       </div>
 
       {/* Declared Skills & Career Interests */}
-      <section className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 sm:p-8 shadow-[0_10px_30px_rgba(30,64,175,0.05)] space-y-6">
+      <section className="rounded-3xl bg-white border border-[#191A23] p-6 sm:p-8 shadow-[0_5px_0_0_#191A23] space-y-6">
         <div>
-          <h2 className="text-base font-extrabold text-[#172D50] flex items-center gap-2">
-            <Sparkles className="w-4 h-4 text-[#3977E8]" />
+          <h2 className="text-base font-extrabold text-[#191A23] flex items-center gap-2">
+            <Sparkles className="w-4 h-4 text-[#191A23]" />
             <span>Declared Skills & Interests</span>
           </h2>
           <p className="text-xs text-slate-500 font-medium mt-0.5">
@@ -304,7 +304,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
                 {profile.existing_skills.map((s) => (
                   <span
                     key={s}
-                    className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold bg-blue-50 text-[#3977E8] border border-blue-200"
+                    className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold bg-[#B9FF66]/40 text-[#191A23] border border-[#191A23]"
                   >
                     <CheckCircle2 className="w-3 h-3 text-emerald-600" />
                     <span>{s}</span>
@@ -326,7 +326,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
                     key={ci}
                     className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold bg-cyan-50 text-[#50BFE8] border border-cyan-200"
                   >
-                    <Target className="w-3 h-3 text-[#3977E8]" />
+                    <Target className="w-3 h-3 text-[#191A23]" />
                     <span>{ci}</span>
                   </span>
                 ))}
@@ -339,12 +339,12 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
 
         {/* Career Goal */}
         {profile.career_goal && (
-          <div className="p-4 rounded-2xl bg-sky-50/70 border border-sky-100 space-y-1.5">
-            <span className="text-xs font-extrabold text-[#3977E8] flex items-center gap-1.5 uppercase tracking-wide">
+          <div className="p-4 rounded-2xl bg-[#F3F3F3] border border-[#191A23] space-y-1.5">
+            <span className="text-xs font-extrabold text-[#191A23] flex items-center gap-1.5 uppercase tracking-wide">
               <Compass className="w-3.5 h-3.5" />
               <span>Stated Career Goal</span>
             </span>
-            <p className="text-sm text-[#172D50] leading-relaxed font-medium">"{profile.career_goal}"</p>
+            <p className="text-sm text-[#191A23] leading-relaxed font-medium">"{profile.career_goal}"</p>
           </div>
         )}
       </section>
@@ -354,7 +354,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
         <div className="flex flex-wrap items-center gap-3">
           <Link
             to="/dashboard"
-            className="inline-flex items-center gap-2 bg-gradient-to-r from-[#3977E8] to-[#2563EB] hover:from-blue-600 hover:to-blue-700 text-white font-extrabold px-6 py-3 rounded-full text-xs transition-all shadow-md shadow-blue-500/20 cursor-pointer"
+            className="inline-flex items-center gap-2 bg-[#191A23] hover:bg-[#2A2B35] text-white font-extrabold px-6 py-3 rounded-full text-xs transition-all shadow-md shadow-[0_3px_0_0_#B9FF66] cursor-pointer"
           >
             <Compass className="w-4 h-4" />
             <span>Go to Dashboard</span>
@@ -362,9 +362,9 @@ export const ProfilePage: React.FC<ProfilePageProps> = ({
 
           <Link
             to="/passport"
-            className="inline-flex items-center gap-2 bg-white hover:bg-slate-50 text-[#172D50] font-bold px-5 py-3 rounded-full border border-sky-200/80 text-xs shadow-sm transition-all cursor-pointer"
+            className="inline-flex items-center gap-2 bg-white hover:bg-slate-50 text-[#191A23] font-bold px-5 py-3 rounded-full border border-[#191A23] text-xs shadow-sm transition-all cursor-pointer"
           >
-            <Award className="w-4 h-4 text-[#3977E8]" />
+            <Award className="w-4 h-4 text-[#191A23]" />
             <span>View Skill Passport</span>
           </Link>
         </div>

@@ -147,16 +147,16 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
   return (
     <div className="space-y-10 py-4 max-w-6xl mx-auto">
       {/* Hero Header */}
-      <section className="relative rounded-3xl bg-gradient-to-br from-white/95 via-[#f0f6ff]/90 to-[#e6f0fd]/90 border border-white/90 p-8 sm:p-10 shadow-[0_15px_40px_rgba(30,64,175,0.06)] overflow-hidden">
+      <section className="relative rounded-3xl bg-gradient-to-br from-white/95 via-[#f0f6ff]/90 to-[#e6f0fd]/90 border border-white/90 p-8 sm:p-10 shadow-[0_5px_0_0_#191A23] overflow-hidden">
         <div className="absolute top-0 right-1/4 w-80 h-80 bg-sky-300/20 rounded-full blur-3xl pointer-events-none -z-10" />
 
         <div className="max-w-2xl space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-[#3977E8] text-xs font-extrabold border border-blue-200/80">
-            <Sparkles className="w-4 h-4 text-[#3977E8]" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#B9FF66]/40 text-[#191A23] text-xs font-extrabold border border-[#191A23]">
+            <Sparkles className="w-4 h-4 text-[#191A23]" />
             <span>Sri Lanka · Curated Study Materials</span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl font-black text-[#172D50] tracking-tight">
+          <h1 className="text-3xl sm:text-4xl font-black text-[#191A23] tracking-tight">
             {t.learningHubTitle}
           </h1>
 
@@ -167,7 +167,7 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
       </section>
 
       {/* Progress & Completion Tracking Banner */}
-      <section className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 shadow-[0_10px_30px_rgba(30,64,175,0.04)]">
+      <section className="rounded-3xl bg-white border border-[#191A23] p-6 shadow-[0_5px_0_0_#191A23]">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-2xl bg-emerald-50 text-emerald-600 border border-emerald-200/80 flex items-center justify-center font-bold">
@@ -175,7 +175,7 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <h3 className="text-sm font-black text-[#172D50]">Materials Progress Tracker</h3>
+                <h3 className="text-sm font-black text-[#191A23]">Materials Progress Tracker</h3>
                 <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
                   {progressPercent}% Complete
                 </span>
@@ -197,22 +197,22 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
 
       {/* Personalized Recommendations Banner (If Logged In) */}
       {profile && recommended.length > 0 && (
-        <section className="rounded-3xl bg-gradient-to-r from-blue-50/90 to-sky-50/90 border border-sky-200/80 p-6 sm:p-8 space-y-4 shadow-sm">
+        <section className="rounded-3xl bg-gradient-to-r from-blue-50/90 to-sky-50/90 border border-[#191A23] p-6 sm:p-8 space-y-4 shadow-sm">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-[#3977E8] to-[#50BFE8] text-white flex items-center justify-center shadow-md">
+              <div className="w-9 h-9 rounded-xl bg-[#191A23] text-white flex items-center justify-center shadow-md">
                 <Target className="w-5 h-5" />
               </div>
               <div>
-                <h2 className="text-base sm:text-lg font-black text-[#172D50]">
+                <h2 className="text-base sm:text-lg font-black text-[#191A23]">
                   {t.recommendedForYou}
                 </h2>
                 <p className="text-xs text-slate-600 font-medium">
-                  Tailored for <span className="font-bold text-[#3977E8]">"{profile.career_goal}"</span> & your target skills.
+                  Tailored for <span className="font-bold text-[#191A23]">"{profile.career_goal}"</span> & your target skills.
                 </p>
               </div>
             </div>
-            <span className="text-xs font-bold px-3 py-1 rounded-full bg-white text-[#3977E8] border border-sky-200">
+            <span className="text-xs font-bold px-3 py-1 rounded-full bg-white text-[#191A23] border border-[#191A23]">
               Personalized AI Match
             </span>
           </div>
@@ -227,12 +227,12 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
                   className={`rounded-2xl bg-white p-4 border transition-all flex flex-col justify-between gap-3 ${
                     isCompleted
                       ? 'border-emerald-300 shadow-sm bg-gradient-to-b from-white to-emerald-50/20'
-                      : 'border-sky-100 shadow-sm hover:shadow-md'
+                      : 'border-[#191A23] shadow-sm hover:shadow-md'
                   }`}
                 >
                   <div className="space-y-2">
                     <div className="flex items-center justify-between">
-                      <span className="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full bg-blue-50 text-[#3977E8] font-mono">
+                      <span className="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full bg-[#B9FF66]/40 text-[#191A23] font-mono">
                         {rec.resource_type}
                       </span>
                       {isCompleted ? (
@@ -246,7 +246,7 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
                         </span>
                       )}
                     </div>
-                    <h3 className="font-bold text-[#172D50] text-xs line-clamp-2">
+                    <h3 className="font-bold text-[#191A23] text-xs line-clamp-2">
                       {rec.title}
                     </h3>
                     <p className="text-[11px] text-slate-500 line-clamp-2">
@@ -260,7 +260,7 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
                         href={rec.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="w-full inline-flex items-center justify-center gap-1.5 text-xs font-bold text-[#3977E8] hover:text-blue-700 bg-sky-50 hover:bg-sky-100/80 py-1.5 px-3 rounded-full transition-colors cursor-pointer"
+                        className="w-full inline-flex items-center justify-center gap-1.5 text-xs font-bold text-[#191A23] hover:text-[#191A23] bg-[#F3F3F3] hover:bg-sky-100/80 py-1.5 px-3 rounded-full transition-colors cursor-pointer"
                       >
                         <span>Open Material</span>
                         <ExternalLink className="w-3 h-3" />
@@ -288,7 +288,7 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
 
       {/* Filter & Search Bar */}
       <section className="space-y-4">
-        <div className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-5 shadow-[0_10px_30px_rgba(30,64,175,0.04)] space-y-4">
+        <div className="rounded-3xl bg-white border border-[#191A23] p-5 shadow-[0_5px_0_0_#191A23] space-y-4">
           {/* Top row: Search input + Submit */}
           <form onSubmit={handleSearchSubmit} className="flex gap-2">
             <div className="relative flex-1">
@@ -298,12 +298,12 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder={t.searchMaterialsPlaceholder}
-                className="w-full rounded-2xl bg-slate-50 border border-slate-200/90 pl-11 pr-4 py-3 text-sm text-[#172D50] placeholder-slate-400 focus:bg-white focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
+                className="w-full rounded-2xl bg-slate-50 border border-slate-200/90 pl-11 pr-4 py-3 text-sm text-[#191A23] placeholder-slate-400 focus:bg-white focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
               />
             </div>
             <button
               type="submit"
-              className="inline-flex items-center gap-2 bg-[#3977E8] hover:bg-blue-600 text-white font-bold px-6 py-3 rounded-2xl text-sm transition-all cursor-pointer shadow-sm"
+              className="inline-flex items-center gap-2 bg-[#191A23] hover:bg-[#191A23] text-white font-bold px-6 py-3 rounded-2xl text-sm transition-all cursor-pointer shadow-sm"
             >
               <Search className="w-4 h-4" />
               <span className="hidden sm:inline">Search</span>
@@ -339,7 +339,7 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
                     onClick={() => setSelectedType(tab.id)}
                     className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
                       active
-                        ? 'bg-gradient-to-r from-[#3977E8] to-[#2563EB] text-white shadow-sm'
+                        ? 'bg-[#191A23] text-white shadow-sm'
                         : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                     }`}
                   >
@@ -355,7 +355,7 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
               <select
                 value={selectedLanguage}
                 onChange={(e) => setSelectedLanguage(e.target.value)}
-                className="rounded-full bg-slate-50 border border-slate-200 px-3 py-1.5 text-xs font-bold text-[#172D50] cursor-pointer"
+                className="rounded-full bg-slate-50 border border-slate-200 px-3 py-1.5 text-xs font-bold text-[#191A23] cursor-pointer"
               >
                 <option value="all">All Languages</option>
                 <option value="en">English</option>
@@ -366,7 +366,7 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
               <select
                 value={selectedDifficulty}
                 onChange={(e) => setSelectedDifficulty(e.target.value)}
-                className="rounded-full bg-slate-50 border border-slate-200 px-3 py-1.5 text-xs font-bold text-[#172D50] cursor-pointer"
+                className="rounded-full bg-slate-50 border border-slate-200 px-3 py-1.5 text-xs font-bold text-[#191A23] cursor-pointer"
               >
                 <option value="all">All Levels</option>
                 <option value="beginner">Beginner</option>
@@ -381,22 +381,22 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
       {/* Resource Cards Grid */}
       {loading ? (
         <div className="py-16 text-center space-y-3">
-          <div className="w-10 h-10 border-4 border-[#3977E8] border-t-transparent rounded-full animate-spin mx-auto" />
+          <div className="w-10 h-10 border-4 border-[#191A23] border-t-transparent rounded-full animate-spin mx-auto" />
           <p className="text-xs font-bold text-slate-500">Loading curated learning materials...</p>
         </div>
       ) : resources.length === 0 ? (
-        <div className="rounded-3xl bg-white p-12 text-center space-y-4 border border-sky-100 shadow-sm">
-          <div className="w-12 h-12 rounded-2xl bg-sky-50 text-[#3977E8] flex items-center justify-center mx-auto">
+        <div className="rounded-3xl bg-white p-12 text-center space-y-4 border border-[#191A23] shadow-sm">
+          <div className="w-12 h-12 rounded-2xl bg-[#F3F3F3] text-[#191A23] flex items-center justify-center mx-auto">
             <BookOpen className="w-6 h-6" />
           </div>
-          <h3 className="text-lg font-bold text-[#172D50]">No Learning Materials Found</h3>
+          <h3 className="text-lg font-bold text-[#191A23]">No Learning Materials Found</h3>
           <p className="text-xs text-slate-500 max-w-sm mx-auto">
             No items matched your current search filters. Try selecting "All Materials" or clearing your search term.
           </p>
           <button
             type="button"
             onClick={handleResetFilters}
-            className="inline-flex items-center gap-2 bg-[#3977E8] text-white text-xs font-bold px-5 py-2.5 rounded-full cursor-pointer hover:bg-blue-600 transition-colors"
+            className="inline-flex items-center gap-2 bg-[#191A23] text-white text-xs font-bold px-5 py-2.5 rounded-full cursor-pointer hover:bg-[#191A23] transition-colors"
           >
             <RotateCcw className="w-3.5 h-3.5" />
             <span>Reset All Filters</span>
@@ -413,10 +413,10 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
             return (
               <div
                 key={resId}
-                className={`rounded-3xl bg-white/90 backdrop-blur-xl border p-6 transition-all flex flex-col justify-between gap-5 group ${
+                className={`rounded-3xl bg-white border p-6 transition-all flex flex-col justify-between gap-5 group ${
                   isCompleted
                     ? 'border-emerald-300 shadow-[0_10px_30px_rgba(16,185,129,0.08)] bg-gradient-to-b from-white to-emerald-50/15'
-                    : 'border-sky-100/90 shadow-[0_10px_30px_rgba(30,64,175,0.05)] hover:shadow-[0_16px_40px_rgba(30,64,175,0.1)] hover:border-sky-300'
+                    : 'border-[#191A23] shadow-[0_5px_0_0_#191A23] hover:shadow-[0_5px_0_0_#191A23] hover:border-[#191A23]'
                 }`}
               >
                 <div className="space-y-3">
@@ -428,7 +428,7 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
                           ? 'bg-rose-50 text-rose-700 border border-rose-200'
                           : isPdf
                           ? 'bg-amber-50 text-amber-700 border border-amber-200'
-                          : 'bg-blue-50 text-[#3977E8] border border-blue-200'
+                          : 'bg-[#B9FF66]/40 text-[#191A23] border border-[#191A23]'
                       }`}
                     >
                       {isVideo ? <Video className="w-3 h-3" /> : isPdf ? <FileText className="w-3 h-3" /> : <BookOpen className="w-3 h-3" />}
@@ -450,7 +450,7 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
 
                   {/* Title & Summary */}
                   <div>
-                    <h3 className="text-base font-black text-[#172D50] group-hover:text-[#3977E8] transition-colors leading-snug">
+                    <h3 className="text-base font-black text-[#191A23] group-hover:text-[#191A23] transition-colors leading-snug">
                       {item.title}
                     </h3>
                     <p className="text-xs text-slate-600 font-medium leading-relaxed mt-2 line-clamp-3">
@@ -463,7 +463,7 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
                     {item.skill_target && (
                       <div className="flex items-center gap-1.5 text-slate-700">
                         <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span className="font-bold text-[#172D50]">{item.skill_target}</span>
+                        <span className="font-bold text-[#191A23]">{item.skill_target}</span>
                       </div>
                     )}
                     <div className="flex items-center justify-between text-[11px] text-slate-400">
@@ -511,7 +511,7 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
                           href={item.url}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#3977E8] to-[#2563EB] hover:from-blue-600 hover:to-blue-700 text-white font-extrabold py-2.5 px-4 rounded-full text-xs shadow-md shadow-blue-500/20 transition-all cursor-pointer"
+                          className="w-full inline-flex items-center justify-center gap-2 bg-[#191A23] hover:bg-[#2A2B35] text-white font-extrabold py-2.5 px-4 rounded-full text-xs shadow-md shadow-[0_3px_0_0_#B9FF66] transition-all cursor-pointer"
                         >
                           <BookOpen className="w-3.5 h-3.5" />
                           <span>{t.startLessonBtn}</span>
@@ -528,7 +528,7 @@ export const LearningHubPage: React.FC<LearningHubPageProps> = ({
                     className={`w-full inline-flex items-center justify-center gap-2 py-2 px-4 rounded-full text-xs font-extrabold transition-all cursor-pointer border ${
                       isCompleted
                         ? 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100 border-emerald-300 shadow-xs'
-                        : 'bg-slate-50 text-slate-600 hover:bg-slate-100 hover:text-[#3977E8] border-slate-200'
+                        : 'bg-slate-50 text-slate-600 hover:bg-slate-100 hover:text-[#191A23] border-slate-200'
                     }`}
                   >
                     <CheckCircle2

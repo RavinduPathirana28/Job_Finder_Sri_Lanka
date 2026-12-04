@@ -128,14 +128,14 @@ export const MissionPage: React.FC<MissionPageProps> = ({
 
   if (!profile || !mission) {
     return (
-      <div className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100 p-8 sm:p-12 text-center space-y-4 shadow-[0_15px_45px_rgba(30,64,175,0.06)]">
-        <h2 className="text-2xl font-black text-[#172D50]">{t.noMissionTitle}</h2>
+      <div className="rounded-3xl bg-white border border-[#191A23] p-8 sm:p-12 text-center space-y-4 shadow-[0_5px_0_0_#191A23]">
+        <h2 className="text-2xl font-black text-[#191A23]">{t.noMissionTitle}</h2>
         <p className="text-sm text-slate-500 font-medium max-w-md mx-auto">
           {t.noMissionDesc}
         </p>
         <Link
           to="/dashboard"
-          className="inline-flex items-center gap-2 bg-gradient-to-r from-[#3977E8] to-[#2563EB] text-white px-7 py-3.5 rounded-full font-extrabold text-sm shadow-lg shadow-blue-500/25 hover:from-blue-600 hover:to-blue-700 transition-all min-h-[46px]"
+          className="inline-flex items-center gap-2 bg-[#191A23] text-white px-7 py-3.5 rounded-full font-extrabold text-sm shadow-lg shadow-[0_3px_0_0_#B9FF66] hover:bg-[#2A2B35] transition-all min-h-[46px]"
         >
           <span>{t.goToDashboard}</span>
           <ArrowRight className="w-4 h-4" />
@@ -179,7 +179,7 @@ export const MissionPage: React.FC<MissionPageProps> = ({
   return (
     <div className="max-w-4xl mx-auto space-y-8 py-2">
       {/* Mission Scenario Header Card */}
-      <div className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 sm:p-8 shadow-[0_15px_45px_rgba(30,64,175,0.06)] space-y-4">
+      <div className="rounded-3xl bg-white border border-[#191A23] p-6 sm:p-8 shadow-[0_5px_0_0_#191A23] space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2">
             <span
@@ -191,7 +191,7 @@ export const MissionPage: React.FC<MissionPageProps> = ({
               {mission.is_remedial ? t.remedialTag : `${t.difficultyLabel}: ${mission.difficulty}`}
             </span>
             <span className="inline-flex items-center gap-1.5 text-xs text-slate-500 font-bold">
-              <Clock className="w-3.5 h-3.5 text-[#3977E8]" /> ~{mission.estimated_minutes} min
+              <Clock className="w-3.5 h-3.5 text-[#191A23]" /> ~{mission.estimated_minutes} min
             </span>
           </div>
 
@@ -199,7 +199,7 @@ export const MissionPage: React.FC<MissionPageProps> = ({
             {mission.target_skills.map((s) => (
               <span
                 key={s}
-                className="px-3 py-1 rounded-full bg-sky-50 text-[#3977E8] text-xs font-bold border border-sky-200"
+                className="px-3 py-1 rounded-full bg-[#F3F3F3] text-[#191A23] text-xs font-bold border border-[#191A23]"
               >
                 {s}
               </span>
@@ -207,10 +207,10 @@ export const MissionPage: React.FC<MissionPageProps> = ({
           </div>
         </div>
 
-        <h1 className="text-2xl sm:text-3xl font-black text-[#172D50] tracking-tight">{mission.title}</h1>
+        <h1 className="text-2xl sm:text-3xl font-black text-[#191A23] tracking-tight">{mission.title}</h1>
 
-        <div className="p-5 rounded-2xl bg-sky-50/70 border border-sky-200/80 text-sm text-slate-800 leading-relaxed space-y-1.5 font-medium">
-          <div className="text-[11px] font-black uppercase tracking-wider text-[#3977E8]">{t.scenarioContext}</div>
+        <div className="p-5 rounded-2xl bg-[#F3F3F3] border border-[#191A23] text-sm text-slate-800 leading-relaxed space-y-1.5 font-medium">
+          <div className="text-[11px] font-black uppercase tracking-wider text-[#191A23]">{t.scenarioContext}</div>
           <p>{mission.scenario_context}</p>
         </div>
 
@@ -219,20 +219,20 @@ export const MissionPage: React.FC<MissionPageProps> = ({
 
       {/* Recommended Learning Resources / Study Guide */}
       {mission.resources && mission.resources.length > 0 && (
-        <div className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 sm:p-7 shadow-[0_10px_30px_rgba(30,64,175,0.04)] space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-sky-100 pb-3">
+        <div className="rounded-3xl bg-white border border-[#191A23] p-6 sm:p-7 shadow-[0_5px_0_0_#191A23] space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#191A23] pb-3">
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-xl bg-blue-50 text-[#3977E8] flex items-center justify-center border border-blue-200">
+              <div className="w-8 h-8 rounded-xl bg-[#B9FF66]/40 text-[#191A23] flex items-center justify-center border border-[#191A23]">
                 <BookOpen className="w-4 h-4" />
               </div>
               <div>
-                <h2 className="text-base font-black text-[#172D50]">{t.studyMaterialsTitle}</h2>
+                <h2 className="text-base font-black text-[#191A23]">{t.studyMaterialsTitle}</h2>
                 <p className="text-xs text-slate-500 font-medium">Review these curated walkthroughs before completing the mission</p>
               </div>
             </div>
             <Link
               to="/learn"
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#3977E8] hover:text-blue-700 bg-sky-50 px-3 py-1.5 rounded-full border border-sky-200 transition-colors"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#191A23] hover:text-[#191A23] bg-[#F3F3F3] px-3 py-1.5 rounded-full border border-[#191A23] transition-colors"
             >
               <span>Explore All Resources</span>
               <ExternalLink className="w-3 h-3" />
@@ -252,7 +252,7 @@ export const MissionPage: React.FC<MissionPageProps> = ({
                   className={`rounded-2xl p-4 border transition-all flex flex-col justify-between gap-3 ${
                     isCompleted
                       ? 'bg-emerald-50/30 border-emerald-300 shadow-xs'
-                      : 'bg-slate-50/80 border-slate-200/70 hover:border-sky-300'
+                      : 'bg-slate-50/80 border-slate-200/70 hover:border-[#191A23]'
                   }`}
                 >
                   <div className="space-y-1.5">
@@ -263,7 +263,7 @@ export const MissionPage: React.FC<MissionPageProps> = ({
                             ? 'bg-rose-50 text-rose-700 border border-rose-200'
                             : isPdf
                             ? 'bg-amber-50 text-amber-700 border border-amber-200'
-                            : 'bg-blue-50 text-[#3977E8] border border-blue-200'
+                            : 'bg-[#B9FF66]/40 text-[#191A23] border border-[#191A23]'
                         }`}
                       >
                         {isVideo ? <Video className="w-3 h-3" /> : isPdf ? <FileText className="w-3 h-3" /> : <BookOpen className="w-3 h-3" />}
@@ -282,7 +282,7 @@ export const MissionPage: React.FC<MissionPageProps> = ({
                         </span>
                       </div>
                     </div>
-                    <h3 className="font-bold text-[#172D50] text-xs line-clamp-2">{res.title}</h3>
+                    <h3 className="font-bold text-[#191A23] text-xs line-clamp-2">{res.title}</h3>
                     <p className="text-[11px] text-slate-500 line-clamp-2 leading-relaxed">{res.summary}</p>
                   </div>
 
@@ -292,7 +292,7 @@ export const MissionPage: React.FC<MissionPageProps> = ({
                         href={res.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center gap-1.5 text-xs font-bold text-[#3977E8] hover:text-blue-700 bg-white hover:bg-sky-50 py-1.5 px-3 rounded-full border border-sky-200 transition-colors cursor-pointer"
+                        className="inline-flex items-center justify-center gap-1.5 text-xs font-bold text-[#191A23] hover:text-[#191A23] bg-white hover:bg-[#F3F3F3] py-1.5 px-3 rounded-full border border-[#191A23] transition-colors cursor-pointer"
                       >
                         <span>{isVideo ? t.watchVideoBtn : isPdf ? t.readPdfBtn : t.startLessonBtn}</span>
                         <ExternalLink className="w-3 h-3" />
@@ -327,15 +327,15 @@ export const MissionPage: React.FC<MissionPageProps> = ({
       {!result ? (
         <form
           onSubmit={handleSubmit}
-          className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 sm:p-8 shadow-[0_15px_45px_rgba(30,64,175,0.06)] space-y-6"
+          className="rounded-3xl bg-white border border-[#191A23] p-6 sm:p-8 shadow-[0_5px_0_0_#191A23] space-y-6"
         >
-          <div className="flex items-center justify-between border-b border-sky-100 pb-3">
-            <h2 className="text-lg font-black text-[#172D50]">{t.missionDeliverables}</h2>
+          <div className="flex items-center justify-between border-b border-[#191A23] pb-3">
+            <h2 className="text-lg font-black text-[#191A23]">{t.missionDeliverables}</h2>
           </div>
 
           {mission.practice_material.map((q, idx) => (
             <div key={q.id} className="space-y-3 p-5 rounded-2xl bg-slate-50/80 border border-slate-200/70">
-              <label className="block text-sm font-bold text-[#172D50]">
+              <label className="block text-sm font-bold text-[#191A23]">
                 {idx + 1}. {q.prompt}
               </label>
 
@@ -345,7 +345,7 @@ export const MissionPage: React.FC<MissionPageProps> = ({
                     <label
                       key={opt}
                       className={`flex items-center gap-3 p-3.5 rounded-xl border text-sm cursor-pointer transition-all ${answers[q.id] === opt
-                        ? 'bg-sky-50 border-[#3977E8] text-[#172D50] font-bold shadow-xs'
+                        ? 'bg-[#F3F3F3] border-[#191A23] text-[#191A23] font-bold shadow-xs'
                         : 'bg-white border-slate-200 text-slate-700 hover:border-slate-300 font-medium'
                         }`}
                     >
@@ -369,17 +369,17 @@ export const MissionPage: React.FC<MissionPageProps> = ({
                   value={answers[q.id] || ''}
                   onChange={(e) => setAnswers({ ...answers, [q.id]: e.target.value })}
                   placeholder={t.answerPlaceholder}
-                  className="w-full rounded-xl bg-white border border-slate-200 px-4 py-3 text-sm text-[#172D50] placeholder-slate-400 focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
+                  className="w-full rounded-xl bg-white border border-slate-200 px-4 py-3 text-sm text-[#191A23] placeholder-slate-400 focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
                 />
               )}
 
-              {q.hint && <p className="text-xs text-[#3977E8] font-bold italic">{t.hintLabel} {q.hint}</p>}
+              {q.hint && <p className="text-xs text-[#191A23] font-bold italic">{t.hintLabel} {q.hint}</p>}
             </div>
           ))}
 
           <div className="space-y-2.5">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <label htmlFor="mission-written-response" className="text-sm font-bold text-[#172D50]">
+              <label htmlFor="mission-written-response" className="text-sm font-bold text-[#191A23]">
                 {t.reasoningLabel}
               </label>
 
@@ -392,7 +392,7 @@ export const MissionPage: React.FC<MissionPageProps> = ({
                   aria-label={voice.isListening ? t.voiceStop : `${t.micBtn} (${voice.activeLanguageCode})`}
                   className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all min-h-[44px] cursor-pointer shadow-sm ${voice.isListening
                     ? 'bg-rose-600 hover:bg-rose-700 text-white animate-pulse ring-2 ring-rose-300'
-                    : 'bg-sky-50 hover:bg-sky-100 text-[#3977E8] border border-sky-200'
+                    : 'bg-[#F3F3F3] hover:bg-sky-100 text-[#191A23] border border-[#191A23]'
                     } ${!voice.isSupported ? 'opacity-50 cursor-not-allowed' : ''}`}
                 >
                   {voice.isListening ? (
@@ -402,9 +402,9 @@ export const MissionPage: React.FC<MissionPageProps> = ({
                     </>
                   ) : (
                     <>
-                      <Mic className="w-3.5 h-3.5 text-[#3977E8]" />
+                      <Mic className="w-3.5 h-3.5 text-[#191A23]" />
                       <span>{t.voiceStart}</span>
-                      <span className="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded-full bg-white text-[#3977E8] border border-sky-200">
+                      <span className="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded-full bg-white text-[#191A23] border border-[#191A23]">
                         {language}
                       </span>
                     </>
@@ -417,7 +417,7 @@ export const MissionPage: React.FC<MissionPageProps> = ({
                     onClick={handleResetVoice}
                     title={t.voiceReset}
                     aria-label={t.voiceReset}
-                    className="p-2 text-slate-500 hover:text-[#172D50] hover:bg-slate-100 rounded-full min-h-[44px] min-w-[44px] flex items-center justify-center cursor-pointer transition-colors"
+                    className="p-2 text-slate-500 hover:text-[#191A23] hover:bg-slate-100 rounded-full min-h-[44px] min-w-[44px] flex items-center justify-center cursor-pointer transition-colors"
                   >
                     <RotateCcw className="w-3.5 h-3.5" />
                   </button>
@@ -479,7 +479,7 @@ export const MissionPage: React.FC<MissionPageProps> = ({
               value={writtenResponse}
               onChange={(e) => setWrittenResponse(e.target.value)}
               placeholder={t.reasoningPlaceholder}
-              className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 p-4 text-sm text-[#172D50] placeholder-slate-400 focus:bg-white focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium leading-relaxed"
+              className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 p-4 text-sm text-[#191A23] placeholder-slate-400 focus:bg-white focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium leading-relaxed"
             />
 
             <p className="text-[11px] text-slate-500">
@@ -490,15 +490,15 @@ export const MissionPage: React.FC<MissionPageProps> = ({
           <button
             type="submit"
             disabled={submitting}
-            className="w-full inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-[#3977E8] to-[#2563EB] hover:from-blue-600 hover:to-blue-700 disabled:opacity-50 text-white font-extrabold px-6 py-4 rounded-full transition-all cursor-pointer shadow-lg shadow-blue-500/25 min-h-[48px] text-sm sm:text-base active:scale-98"
+            className="w-full inline-flex items-center justify-center gap-2.5 bg-[#191A23] hover:bg-[#2A2B35] disabled:opacity-50 text-white font-extrabold px-6 py-4 rounded-full transition-all cursor-pointer shadow-lg shadow-[0_3px_0_0_#B9FF66] min-h-[48px] text-sm sm:text-base active:scale-98"
           >
             <Send className="w-4 h-4" />
             <span>{submitting ? t.evaluatingBtn : t.submitWorkBtn}</span>
           </button>
         </form>
       ) : (
-        <div className="rounded-3xl bg-white/95 backdrop-blur-xl border border-sky-200 p-6 sm:p-8 shadow-[0_15px_45px_rgba(30,64,175,0.08)] space-y-6">
-          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-sky-100 pb-4">
+        <div className="rounded-3xl bg-white/95 backdrop-blur-xl border border-[#191A23] p-6 sm:p-8 shadow-[0_5px_0_0_#191A23] space-y-6">
+          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#191A23] pb-4">
             <div className="flex items-center gap-3.5">
               {result.evaluation.passed ? (
                 <CheckCircle2 className="w-10 h-10 text-emerald-600 shrink-0" />
@@ -506,7 +506,7 @@ export const MissionPage: React.FC<MissionPageProps> = ({
                 <AlertTriangle className="w-10 h-10 text-amber-600 shrink-0" />
               )}
               <div>
-                <h2 className="text-2xl font-black text-[#172D50]">
+                <h2 className="text-2xl font-black text-[#191A23]">
                   {t.scoreLabel} {result.evaluation.overall_score}/100 —{' '}
                   <span className={result.evaluation.passed ? 'text-emerald-700' : 'text-amber-700'}>
                     {result.evaluation.passed ? t.skillDemonstrated : t.needsPractice}
@@ -518,17 +518,17 @@ export const MissionPage: React.FC<MissionPageProps> = ({
           </div>
 
           <div className="space-y-3">
-            <div className="text-xs font-bold uppercase tracking-wider text-[#3977E8]">{t.rubricBreakdown}</div>
+            <div className="text-xs font-bold uppercase tracking-wider text-[#191A23]">{t.rubricBreakdown}</div>
             {result.evaluation.rubric_scores.map((r) => (
               <div
                 key={r.criterion}
                 className="flex flex-wrap items-center justify-between gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100 text-sm"
               >
                 <div>
-                  <div className="font-extrabold text-[#172D50]">{r.criterion}</div>
+                  <div className="font-extrabold text-[#191A23]">{r.criterion}</div>
                   <div className="text-xs text-slate-500 font-medium mt-0.5">{r.comment}</div>
                 </div>
-                <span className="font-mono font-bold text-[#172D50] text-base">
+                <span className="font-mono font-bold text-[#191A23] text-base">
                   {r.score} / {r.max_score}
                 </span>
               </div>
@@ -538,7 +538,7 @@ export const MissionPage: React.FC<MissionPageProps> = ({
           {result.remedial_mission && (
             <div className="rounded-3xl bg-amber-50 border border-amber-200 p-6 space-y-3.5 text-amber-950">
               <div className="text-xs font-black uppercase tracking-wide text-amber-800">{t.remedialBanner}</div>
-              <div className="font-black text-[#172D50] text-lg">{result.remedial_mission.title}</div>
+              <div className="font-black text-[#191A23] text-lg">{result.remedial_mission.title}</div>
               <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
                 {t.weakSkillsPrefix} <span className="text-amber-800 font-bold">{result.evaluation.weak_skills.join(', ')}</span>.
                 {' '}{t.remedialExplanation}

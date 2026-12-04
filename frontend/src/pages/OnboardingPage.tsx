@@ -205,11 +205,11 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
     <div className="max-w-3xl mx-auto space-y-8 py-2">
       {/* Header Banner */}
       <div>
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 text-[#3977E8] text-xs font-bold border border-blue-200/80 mb-2">
+        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#B9FF66]/40 text-[#191A23] text-xs font-bold border border-[#191A23] mb-2">
           <Sparkles className="w-3.5 h-3.5" />
           <span>{t.onboardingBadge}</span>
         </div>
-        <h1 className="text-3xl font-black text-[#172D50] tracking-tight">
+        <h1 className="text-3xl font-black text-[#191A23] tracking-tight">
           {authMode === 'login' ? 'Log In to SkillBridge' : t.onboardingTitle}
         </h1>
         <p className="text-xs sm:text-sm text-slate-500 font-medium mt-1">
@@ -221,7 +221,7 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
 
       {/* Mode Switcher Tabs */}
       <div className="flex justify-center">
-        <div className="bg-sky-50/80 p-1.5 rounded-full border border-sky-200/80 inline-flex shadow-inner">
+        <div className="bg-[#F3F3F3] p-1.5 rounded-full border border-[#191A23] inline-flex shadow-inner">
           <button
             type="button"
             onClick={() => {
@@ -229,8 +229,8 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
               setError(null);
             }}
             className={`inline-flex items-center gap-2 px-6 py-2 rounded-full text-xs sm:text-sm font-bold transition-all cursor-pointer ${authMode === 'login'
-              ? 'bg-gradient-to-r from-[#3977E8] to-[#2563EB] text-white shadow-md shadow-blue-500/20 scale-102'
-              : 'text-slate-600 hover:text-[#172D50]'
+              ? 'bg-[#191A23] text-white shadow-md shadow-[0_3px_0_0_#B9FF66] scale-102'
+              : 'text-slate-600 hover:text-[#191A23]'
               }`}
           >
             <LogIn className="w-3.5 h-3.5" />
@@ -243,8 +243,8 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
               setError(null);
             }}
             className={`inline-flex items-center gap-2 px-6 py-2 rounded-full text-xs sm:text-sm font-bold transition-all cursor-pointer ${authMode === 'register'
-              ? 'bg-gradient-to-r from-[#3977E8] to-[#2563EB] text-white shadow-md shadow-blue-500/20 scale-102'
-              : 'text-slate-600 hover:text-[#172D50]'
+              ? 'bg-[#191A23] text-white shadow-md shadow-[0_3px_0_0_#B9FF66] scale-102'
+              : 'text-slate-600 hover:text-[#191A23]'
               }`}
           >
             <UserPlus className="w-3.5 h-3.5" />
@@ -267,11 +267,11 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
       {authMode === 'login' ? (
         <form
           onSubmit={handleLoginSubmit}
-          className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 sm:p-8 shadow-[0_15px_40px_rgba(30,64,175,0.06)] space-y-6"
+          className="rounded-3xl bg-white border border-[#191A23] p-6 sm:p-8 shadow-[0_5px_0_0_#191A23] space-y-6"
         >
-          <div className="border-b border-sky-100 pb-4">
-            <h2 className="text-xl font-bold text-[#172D50] flex items-center gap-2">
-              <LogIn className="w-5 h-5 text-[#3977E8]" />
+          <div className="border-b border-[#191A23] pb-4">
+            <h2 className="text-xl font-bold text-[#191A23] flex items-center gap-2">
+              <LogIn className="w-5 h-5 text-[#191A23]" />
               <span>Log In to Your Journey</span>
             </h2>
             <p className="text-xs text-slate-500 font-medium mt-1">
@@ -281,8 +281,8 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
 
           <div className="space-y-4">
             <label className="block space-y-1.5">
-              <span className="text-xs font-bold text-[#172D50] flex items-center gap-1.5">
-                <User className="w-3.5 h-3.5 text-[#3977E8]" />
+              <span className="text-xs font-bold text-[#191A23] flex items-center gap-1.5">
+                <User className="w-3.5 h-3.5 text-[#191A23]" />
                 <span>Username or Email *</span>
               </span>
               <input
@@ -291,13 +291,13 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
                 value={loginIdentifier}
                 onChange={(e) => setLoginIdentifier(e.target.value)}
                 placeholder="e.g. nimali_matara or nimali@example.com"
-                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#172D50] placeholder-slate-400 focus:bg-white focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
+                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#191A23] placeholder-slate-400 focus:bg-white focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
               />
             </label>
 
             <label className="block space-y-1.5">
-              <span className="text-xs font-bold text-[#172D50] flex items-center gap-1.5">
-                <Lock className="w-3.5 h-3.5 text-[#3977E8]" />
+              <span className="text-xs font-bold text-[#191A23] flex items-center gap-1.5">
+                <Lock className="w-3.5 h-3.5 text-[#191A23]" />
                 <span>Password *</span>
               </span>
               <input
@@ -306,7 +306,7 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
                 value={loginPassword}
                 onChange={(e) => setLoginPassword(e.target.value)}
                 placeholder="••••••••"
-                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#172D50] placeholder-slate-400 focus:bg-white focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
+                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#191A23] placeholder-slate-400 focus:bg-white focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
               />
             </label>
           </div>
@@ -314,7 +314,7 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
           <button
             type="submit"
             disabled={loggingIn}
-            className="w-full inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-[#3977E8] to-[#2563EB] hover:from-blue-600 hover:to-blue-700 disabled:opacity-50 text-white font-extrabold px-6 py-4 rounded-full transition-all cursor-pointer min-h-[48px] shadow-lg shadow-blue-500/25 text-sm sm:text-base active:scale-98"
+            className="w-full inline-flex items-center justify-center gap-2.5 bg-[#191A23] hover:bg-[#2A2B35] disabled:opacity-50 text-white font-extrabold px-6 py-4 rounded-full transition-all cursor-pointer min-h-[48px] shadow-lg shadow-[0_3px_0_0_#B9FF66] text-sm sm:text-base active:scale-98"
           >
             <LogIn className="w-5 h-5" />
             <span>{loggingIn ? 'Logging in...' : 'Log In to SkillBridge'}</span>
@@ -329,7 +329,7 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
                   setAuthMode('register');
                   setError(null);
                 }}
-                className="text-[#3977E8] hover:text-blue-700 font-bold underline cursor-pointer"
+                className="text-[#191A23] hover:text-[#191A23] font-bold underline cursor-pointer"
               >
                 Register here
               </button>
@@ -342,21 +342,21 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
         /* ========================================================================= */
         <form
           onSubmit={handleRegisterSubmit}
-          className="rounded-3xl bg-white/90 backdrop-blur-xl border border-sky-100/90 p-6 sm:p-8 shadow-[0_15px_40px_rgba(30,64,175,0.06)] space-y-6"
+          className="rounded-3xl bg-white border border-[#191A23] p-6 sm:p-8 shadow-[0_5px_0_0_#191A23] space-y-6"
         >
           {/* Section 1: Account Credentials */}
-          <div className="p-5 rounded-2xl bg-sky-50/80 border border-sky-100 space-y-4">
-            <div className="flex items-center justify-between border-b border-sky-200/60 pb-3">
+          <div className="p-5 rounded-2xl bg-[#F3F3F3] border border-[#191A23] space-y-4">
+            <div className="flex items-center justify-between border-b border-[#191A23]/60 pb-3">
               <div className="flex items-center gap-2">
-                <Lock className="w-4 h-4 text-[#3977E8]" />
-                <span className="text-sm font-bold text-[#172D50]">Account Sign-In Details</span>
+                <Lock className="w-4 h-4 text-[#191A23]" />
+                <span className="text-sm font-bold text-[#191A23]">Account Sign-In Details</span>
               </div>
             </div>
 
             <div className="grid sm:grid-cols-3 gap-4">
               <label className="block space-y-1.5">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold text-[#172D50]">Username *</span>
+                  <span className="text-xs font-bold text-[#191A23]">Username *</span>
                   {usernameStatus === 'checking' && (
                     <span className="text-[10px] text-amber-600 font-bold animate-pulse">Checking...</span>
                   )}
@@ -377,12 +377,12 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
                   }}
                   onBlur={handleCheckUsername}
                   placeholder="e.g. nimali_matara"
-                  className="w-full rounded-2xl bg-white border border-slate-200/90 px-4 py-2.5 text-sm text-[#172D50] placeholder-slate-400 focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
+                  className="w-full rounded-2xl bg-white border border-slate-200/90 px-4 py-2.5 text-sm text-[#191A23] placeholder-slate-400 focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
                 />
               </label>
 
               <label className="block space-y-1.5">
-                <span className="text-xs font-bold text-[#172D50] flex items-center gap-1">
+                <span className="text-xs font-bold text-[#191A23] flex items-center gap-1">
                   <Mail className="w-3 h-3 text-slate-400" />
                   <span>Email (Optional)</span>
                 </span>
@@ -391,19 +391,19 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
                   value={form.email || ''}
                   onChange={(e) => setForm({ ...form, email: e.target.value })}
                   placeholder="nimali@example.com"
-                  className="w-full rounded-2xl bg-white border border-slate-200/90 px-4 py-2.5 text-sm text-[#172D50] placeholder-slate-400 focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
+                  className="w-full rounded-2xl bg-white border border-slate-200/90 px-4 py-2.5 text-sm text-[#191A23] placeholder-slate-400 focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
                 />
               </label>
 
               <label className="block space-y-1.5">
-                <span className="text-xs font-bold text-[#172D50]">Password *</span>
+                <span className="text-xs font-bold text-[#191A23]">Password *</span>
                 <input
                   required
                   type="password"
                   value={form.password || ''}
                   onChange={(e) => setForm({ ...form, password: e.target.value })}
                   placeholder="At least 6 characters"
-                  className="w-full rounded-2xl bg-white border border-slate-200/90 px-4 py-2.5 text-sm text-[#172D50] placeholder-slate-400 focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
+                  className="w-full rounded-2xl bg-white border border-slate-200/90 px-4 py-2.5 text-sm text-[#191A23] placeholder-slate-400 focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
                 />
               </label>
             </div>
@@ -412,23 +412,23 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
           {/* Section 2: Personal Profile */}
           <div className="grid sm:grid-cols-2 gap-5">
             <label className="block space-y-1.5">
-              <span className="text-xs font-bold text-[#172D50]">{t.labelDisplayName} *</span>
+              <span className="text-xs font-bold text-[#191A23]">{t.labelDisplayName} *</span>
               <input
                 required
                 type="text"
                 value={form.display_name}
                 onChange={(e) => setForm({ ...form, display_name: e.target.value })}
                 placeholder={t.placeholderDisplayName}
-                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#172D50] placeholder-slate-400 focus:bg-white focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
+                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#191A23] placeholder-slate-400 focus:bg-white focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
               />
             </label>
 
             <label className="block space-y-1.5">
-              <span className="text-xs font-bold text-[#172D50]">{t.labelDistrict}</span>
+              <span className="text-xs font-bold text-[#191A23]">{t.labelDistrict}</span>
               <select
                 value={form.district}
                 onChange={(e) => setForm({ ...form, district: e.target.value })}
-                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#172D50] focus:bg-white focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium cursor-pointer"
+                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#191A23] focus:bg-white focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium cursor-pointer"
               >
                 {SRI_LANKA_DISTRICTS.map((d) => (
                   <option key={d} value={d}>
@@ -441,13 +441,13 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
 
           <div className="grid sm:grid-cols-2 gap-5">
             <label className="block space-y-1.5">
-              <span className="text-xs font-bold text-[#172D50]">{t.labelEducationLevel}</span>
+              <span className="text-xs font-bold text-[#191A23]">{t.labelEducationLevel}</span>
               <select
                 value={form.education_level}
                 onChange={(e) =>
                   setForm({ ...form, education_level: e.target.value as EducationLevel })
                 }
-                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#172D50] focus:bg-white focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium cursor-pointer"
+                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#191A23] focus:bg-white focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium cursor-pointer"
               >
                 <option value="ol_student">{t.eduOlStudent}</option>
                 <option value="al_student">{t.eduAlStudent}</option>
@@ -459,13 +459,13 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
             </label>
 
             <label className="block space-y-1.5">
-              <span className="text-xs font-bold text-[#172D50]">{t.labelAlStream}</span>
+              <span className="text-xs font-bold text-[#191A23]">{t.labelAlStream}</span>
               <input
                 type="text"
                 value={form.al_stream || ''}
                 onChange={(e) => setForm({ ...form, al_stream: e.target.value })}
                 placeholder={t.placeholderAlStream}
-                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#172D50] placeholder-slate-400 focus:bg-white focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
+                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#191A23] placeholder-slate-400 focus:bg-white focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
               />
             </label>
           </div>
@@ -473,13 +473,13 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
           {/* Section 3: Device & Connectivity Constraints */}
           <div className="grid sm:grid-cols-3 gap-5">
             <label className="block space-y-1.5">
-              <span className="text-xs font-bold text-[#172D50]">{t.labelPrimaryDevice}</span>
+              <span className="text-xs font-bold text-[#191A23]">{t.labelPrimaryDevice}</span>
               <select
                 value={form.available_device}
                 onChange={(e) =>
                   setForm({ ...form, available_device: e.target.value as DeviceType })
                 }
-                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#172D50] focus:bg-white focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium cursor-pointer"
+                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#191A23] focus:bg-white focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium cursor-pointer"
               >
                 <option value="smartphone">{t.deviceSmartphone}</option>
                 <option value="laptop">{t.deviceLaptop}</option>
@@ -489,7 +489,7 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
             </label>
 
             <label className="block space-y-1.5">
-              <span className="text-xs font-bold text-[#172D50]">{t.labelInternet}</span>
+              <span className="text-xs font-bold text-[#191A23]">{t.labelInternet}</span>
               <select
                 value={form.internet_availability}
                 onChange={(e) =>
@@ -498,7 +498,7 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
                     internet_availability: e.target.value as InternetAvailability,
                   })
                 }
-                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#172D50] focus:bg-white focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium cursor-pointer"
+                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#191A23] focus:bg-white focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium cursor-pointer"
               >
                 <option value="mobile_data_limited">{t.netMobileData}</option>
                 <option value="reliable_broadband">{t.netBroadband}</option>
@@ -507,7 +507,7 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
             </label>
 
             <label className="block space-y-1.5">
-              <span className="text-xs font-bold text-[#172D50]">{t.labelWeeklyHours}</span>
+              <span className="text-xs font-bold text-[#191A23]">{t.labelWeeklyHours}</span>
               <input
                 type="number"
                 min={1}
@@ -516,7 +516,7 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
                 onChange={(e) =>
                   setForm({ ...form, weekly_hours: parseInt(e.target.value, 10) || 5 })
                 }
-                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#172D50] focus:bg-white focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
+                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#191A23] focus:bg-white focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
               />
             </label>
           </div>
@@ -524,24 +524,24 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
           {/* Section 4: Skills & Career Goal */}
           <div className="grid sm:grid-cols-2 gap-5">
             <label className="block space-y-1.5">
-              <span className="text-xs font-bold text-[#172D50]">{t.labelExistingSkills}</span>
+              <span className="text-xs font-bold text-[#191A23]">{t.labelExistingSkills}</span>
               <input
                 type="text"
                 value={skillsText}
                 onChange={(e) => setSkillsText(e.target.value)}
                 placeholder={t.placeholderExistingSkills}
-                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#172D50] placeholder-slate-400 focus:bg-white focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
+                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#191A23] placeholder-slate-400 focus:bg-white focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
               />
             </label>
 
             <label className="block space-y-1.5">
-              <span className="text-xs font-bold text-[#172D50]">{t.labelCareerInterests}</span>
+              <span className="text-xs font-bold text-[#191A23]">{t.labelCareerInterests}</span>
               <input
                 type="text"
                 value={interestsText}
                 onChange={(e) => setInterestsText(e.target.value)}
                 placeholder={t.placeholderCareerInterests}
-                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#172D50] placeholder-slate-400 focus:bg-white focus:border-[#3977E8] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
+                className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#191A23] placeholder-slate-400 focus:bg-white focus:border-[#191A23] focus:ring-4 focus:ring-sky-100 transition-all font-medium"
               />
             </label>
           </div>
@@ -549,7 +549,7 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
           {/* Career Goal with Voice Integration */}
           <div className="space-y-2.5 pt-2">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <label htmlFor="career-goal-textarea" className="text-xs font-bold text-[#172D50]">
+              <label htmlFor="career-goal-textarea" className="text-xs font-bold text-[#191A23]">
                 {t.labelCareerGoal}
               </label>
 
@@ -561,7 +561,7 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
                   title={`${voice.isListening ? t.voiceStop : t.voiceStart} (${language.toUpperCase()})`}
                   className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer min-h-[42px] ${voice.isListening
                     ? 'bg-rose-500 text-white animate-pulse shadow-md shadow-rose-500/30'
-                    : 'bg-sky-50 text-[#3977E8] border border-sky-200 hover:bg-sky-100/80 shadow-sm'
+                    : 'bg-[#F3F3F3] text-[#191A23] border border-[#191A23] hover:bg-sky-100/80 shadow-sm'
                     }`}
                 >
                   {voice.isListening ? (
@@ -571,9 +571,9 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
                     </>
                   ) : (
                     <>
-                      <Mic className="w-3.5 h-3.5 text-[#3977E8]" />
+                      <Mic className="w-3.5 h-3.5 text-[#191A23]" />
                       <span>{t.voiceStart}</span>
-                      <span className="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded-full bg-white text-[#3977E8] border border-sky-200 shadow-xs">
+                      <span className="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded-full bg-white text-[#191A23] border border-[#191A23] shadow-xs">
                         {language}
                       </span>
                     </>
@@ -649,20 +649,20 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
               value={form.career_goal}
               onChange={(e) => setForm({ ...form, career_goal: e.target.value })}
               placeholder={t.placeholderCareerGoal}
-              className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#172D50] placeholder-slate-400 focus:bg-white focus:ring-4 focus:ring-sky-100 focus:border-[#3977E8] transition-all font-medium leading-relaxed"
+              className="w-full rounded-2xl bg-slate-50/70 border border-slate-200/90 px-4 py-3 text-sm text-[#191A23] placeholder-slate-400 focus:bg-white focus:ring-4 focus:ring-sky-100 focus:border-[#191A23] transition-all font-medium leading-relaxed"
             />
 
             {/* Privacy & Fallback Disclosures */}
             <div className="flex flex-wrap items-center justify-between gap-1 text-[11px] text-slate-500 pt-0.5 font-medium">
               <span className="leading-snug">{t.voicePrivacyNotice}</span>
-              <span className="text-[#3977E8] font-bold">{t.voiceTypeFallback}</span>
+              <span className="text-[#191A23] font-bold">{t.voiceTypeFallback}</span>
             </div>
           </div>
 
           <button
             type="submit"
             disabled={submitting}
-            className="w-full inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-[#3977E8] to-[#2563EB] hover:from-blue-600 hover:to-blue-700 disabled:opacity-50 text-white font-extrabold px-6 py-4 rounded-full transition-all cursor-pointer min-h-[48px] shadow-lg shadow-blue-500/25 text-sm sm:text-base active:scale-98"
+            className="w-full inline-flex items-center justify-center gap-2.5 bg-[#191A23] hover:bg-[#2A2B35] disabled:opacity-50 text-white font-extrabold px-6 py-4 rounded-full transition-all cursor-pointer min-h-[48px] shadow-lg shadow-[0_3px_0_0_#B9FF66] text-sm sm:text-base active:scale-98"
           >
             <UserCheck className="w-5 h-5" />
             <span>{submitting ? t.createProfileSaving : t.createProfileBtn}</span>
@@ -677,7 +677,7 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({
                   setAuthMode('login');
                   setError(null);
                 }}
-                className="text-[#3977E8] hover:text-blue-700 font-bold underline cursor-pointer"
+                className="text-[#191A23] hover:text-[#191A23] font-bold underline cursor-pointer"
               >
                 Log In here
               </button>
