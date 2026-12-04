@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Simple Daily Cashbook Guide for Sri Lankan Small Shops",
+    "url": null,
+    "resource_type": "micro_lesson",
+    "language": "si",
+    "summary": "ආදායම (Cash In) සහ වියදම (Cash Out) තීරු දෙකක සටහන් කර ශුද්ධ මුදල් ශේෂය (Net Cash = Income - Expenses) සොයන ආකාරය."
+  },
+  {
+    "title": "තොග වියදම් සහ මෙහෙයුම් වියදම් වෙන්කර හඳුනාගැනීම (Stock vs. Operating Expenses)",
+    "url": null,
+    "resource_type": "micro_lesson",
+    "language": "si",
+    "summary": "නැවත විකිණීමට ගන්නා භාණ්ඩ (Stock Purchases) සහ විදුලි/ජල/කුලී බිල්පත් (Operating Expenses) නිවැරදිව වර්ග කරන ආකාරය."
+  },
+  {
+    "title": "அடிப்படை வணிக கணக்குப் பதிவு வழிகாட்டி (Basic Business Bookkeeping)",
+    "url": null,
+    "resource_type": "micro_lesson",
+    "language": "ta",
+    "summary": "தினசரி வருமானம் (Cash In) மற்றும் செலவுகளை (Cash Out) பிரித்து நிகர பண இருப்பை கணக்கிடும் எளிய முறை."
+  },
+  {
+    "title": "சரக்கு செலவு vs இயக்கச் செலவு (Stock vs. Operating Expenses in Tamil)",
+    "url": null,
+    "resource_type": "micro_lesson",
+    "language": "ta",
+    "summary": "விற்பனைக்கான பொருட்கள் கொள்முதல் (Stock) மற்றும் மின்சாரம்/வாடகை (Operating Expense) ஆகியவற்றை வேறுபடுத்தும் முறை."
+  },
+  {
+    "title": "NVQ Level 4 Accounting & VTA / NAITA Pathways Overview",
+    "url": null,
+    "resource_type": "guide",
+    "language": "en",
+    "summary": "How Sri Lankan school leavers progress from O/L or A/L Commerce to NVQ Level 3/4 or AAT Foundation."
+  },
+  {
+    "title": "SQL Deduplication & Retail KPI Cheat Sheet",
+    "url": null,
+    "resource_type": "cheatsheet",
+    "language": "en",
+    "summary": "Using DISTINCT / ROW_NUMBER() and WHERE amount IS NOT NULL before computing Average Basket Value (ABV) and WoW growth."
+  },
+  {
+    "title": "REST API Input Validation & Status Code Guide",
+    "url": null,
+    "resource_type": "cheatsheet",
+    "language": "en",
+    "summary": "Handling negative quantities, 400 Bad Request vs 200 OK, and calculating accurate order line totals in backend APIs."
+  },
+  {
+    "title": "Mobile Spreadsheet & WhatsApp Order Tracking Guide",
+    "url": null,
+    "resource_type": "guide",
+    "language": "en",
+    "summary": "Recording customer orders, delivery fees, and cash-on-delivery (COD) balances accurately on a smartphone."
+  }
+]

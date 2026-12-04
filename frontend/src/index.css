@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-size: 17px;
+  }
+
+  @media (min-width: 1024px) {
+    html {
+      font-size: 18px;
+    }
+  }
+
+  body {
+    font-family: 'Inter', 'Noto Sans Sinhala', 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
+    background-color: #F1F6FF;
+    color: #172D50;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Custom Light Glass Scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #F1F6FF;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94A3B8;
+  }
+}
+
+/* Subtle 3D and Glass utility animations */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1deg);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(8px) rotate(-1deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.05);
+  }
+}
+
+/* Ambient Smoke & Ethereal Mist Animations */
+@keyframes smokeDrift1 {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1) rotate(0deg);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate(45px, -20px) scale(1.15) rotate(4deg);
+    opacity: 0.8;
+  }
+}
+
+@keyframes smokeDrift2 {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1.1) rotate(0deg);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translate(-40px, 25px) scale(0.95) rotate(-5deg);
+    opacity: 0.75;
+  }
+}
+
+@keyframes smokeDrift3 {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translate(30px, 35px) scale(1.2) rotate(3deg);
+    opacity: 0.85;
+  }
+}
+
+.animate-smoke-1 {
+  animation: smokeDrift1 14s ease-in-out infinite;
+}
+
+.animate-smoke-2 {
+  animation: smokeDrift2 18s ease-in-out infinite;
+}
+
+.animate-smoke-3 {
+  animation: smokeDrift3 22s ease-in-out infinite;
+}
+
+@keyframes loaderSlide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}
+
+.animate-float {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 7s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+.animate-loader-slide {
+  animation: loaderSlide 1.3s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Accessibility: Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .animate-float,
+  .animate-float-reverse,
+  .animate-pulse-glow,
+  .animate-smoke-1,
+  .animate-smoke-2,
+  .animate-smoke-3 {
+    animation: none !important;
+  }
+  .animate-loader-slide {
+    animation: none !important;
+    transform: none !important;
+    width: 100% !important;
+  }
+}
+
+/* Glass Card Styling Helpers */
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 35px -8px rgba(30, 64, 175, 0.08), 0 2px 6px rgba(30, 64, 175, 0.03);
+}
+
+.glass-card-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 45px -10px rgba(30, 64, 175, 0.14), 0 4px 12px rgba(30, 64, 175, 0.05);
+  border-color: rgba(57, 119, 232, 0.35);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}

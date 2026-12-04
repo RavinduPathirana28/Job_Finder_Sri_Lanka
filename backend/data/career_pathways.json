@@ -1,0 +1,80 @@
+{
+  "school_leaver_commerce": [
+    {
+      "title": "Accounts Assistant / SME Bookkeeper (NVQ Level 4 Pathway)",
+      "fit_summary": "A/L Commerce background aligns directly with practical SME cashbook, invoicing, and expense management.",
+      "education_pathway": "NVQ Level 4 Accounting Technician / AAT Sri Lanka Foundation",
+      "estimated_readiness": "foundational"
+    },
+    {
+      "title": "Junior Business Administration Trainee",
+      "fit_summary": "Ideal entry pathway using mobile-friendly spreadsheets, order tracking, and basic office coordination.",
+      "education_pathway": "VTA / NAITA Business Administration Certificate",
+      "estimated_readiness": "foundational"
+    }
+  ],
+  "school_leaver_general": [
+    {
+      "title": "Digital Office & Customer Operations Assistant",
+      "fit_summary": "Builds foundational digital literacy, customer communication, WhatsApp order tracking, and mobile spreadsheet skills.",
+      "education_pathway": "NVQ Level 3/4 ICT Technician (VTA / Technical College)",
+      "estimated_readiness": "foundational"
+    },
+    {
+      "title": "Retail & Inventory Operations Coordinator",
+      "fit_summary": "Practical entry track for O/L and A/L school leavers focusing on stock ledger accuracy and daily billing.",
+      "education_pathway": "NAITA Retail & Inventory Apprenticeship Track",
+      "estimated_readiness": "foundational"
+    }
+  ],
+  "nvq_vocational_tech": [
+    {
+      "title": "NVQ ICT & Office Systems Support Technician",
+      "fit_summary": "Bridges vocational ICT training with real SME digital record-keeping, spreadsheet automation, and customer support.",
+      "education_pathway": "NVQ Level 4 ICT / National Youth Services Council (NYSC) / VTA",
+      "estimated_readiness": "developing"
+    },
+    {
+      "title": "Junior Cooperative & Inventory Accounts Clerk",
+      "fit_summary": "Combines vocational administration skills with supplier invoice checking and daily stock reconciliation.",
+      "education_pathway": "Department of Technical Education & Training (DTET) Commerce Certificate",
+      "estimated_readiness": "developing"
+    }
+  ],
+  "undergraduate_data": [
+    {
+      "title": "Junior Data Analyst / Retail BI Intern",
+      "fit_summary": "Leverages Python and SQL foundations while building retail KPI modeling, data cleaning, and executive reporting.",
+      "education_pathway": "BSc IT / Data Science Industrial Training Track",
+      "estimated_readiness": "developing"
+    },
+    {
+      "title": "Operations & Reporting Analyst Intern",
+      "fit_summary": "Strong adjacent pathway focusing on automated CSV reporting and branch-level performance tracking.",
+      "education_pathway": "University Career Guidance Unit Internship Program",
+      "estimated_readiness": "developing"
+    }
+  ],
+  "undergraduate_software": [
+    {
+      "title": "Junior Full-Stack / Backend API Engineer Intern",
+      "fit_summary": "Applies programming fundamentals to REST API debugging, input validation, and database query optimization.",
+      "education_pathway": "BSc Computer Science / IT Industrial Placement Track",
+      "estimated_readiness": "developing"
+    },
+    {
+      "title": "QA Automation & Technical Support Intern",
+      "fit_summary": "High-demand entry pathway into Sri Lankan software companies via test-case design and bug reproduction.",
+      "education_pathway": "SLASSCOM / University Industry Readiness Track",
+      "estimated_readiness": "developing"
+    }
+  ],
+  "undergraduate_general": [
+    {
+      "title": "Junior Digital Product & Business Analyst Intern",
+      "fit_summary": "Builds practical portfolio deliverables connecting business requirements, KPI tracking, and digital tools.",
+      "education_pathway": "Undergraduate Industrial Placement / Open-Source Portfolio",
+      "estimated_readiness": "developing"
+    }
+  ]
+}

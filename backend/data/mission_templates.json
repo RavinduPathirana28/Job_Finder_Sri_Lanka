@@ -1,0 +1,416 @@
+{
+  "bookkeeping_beginner_si": {
+    "title": "මාතර සිල්ලර වෙළඳසැලේ දෛනික මුදල් පොත (Daily Shop Cashbook)",
+    "language": "si",
+    "difficulty": "beginner",
+    "is_remedial": false,
+    "target_skills": ["Daily Cashbook Recording", "Expense Categorization"],
+    "learning_objectives": [
+      "දෛනික ආදායම සහ වියදම් නිවැරදිව වෙන්කර හඳුනාගැනීම",
+      "ව්‍යාපාරික තොග වියදම් සහ මෙහෙයුම් වියදම් වර්ගීකරණය කිරීම",
+      "දෛනික ශුද්ධ මුදල් ශේෂය (Net Cash) ගණනය කිරීම"
+    ],
+    "scenario_context": "මාතර නගරයේ 'රුහුණු ස්ටෝර්ස්' කුඩා වෙළඳසැලේ අද දින ගනුදෙනු: උදෑසන විකුණුම් රු. 12,500, සවස විකුණුම් රු. 8,500. සැපයුම්කරුට සහල් තොග සඳහා ගෙවූ මුදල රු. 9,000, විදුලි බිල රු. 2,500, සහ කඩේ කුලී අත්තිකාරම රු. 1,500.",
+    "instructions": "ඔබේ ස්මාර්ට්ෆෝනයෙන් පහත ගණනය කිරීම් 3 සම්පූර්ණ කර කෙටි පැහැදිලි කිරීමක් ලියන්න.",
+    "practice_material": [
+      {
+        "id": "q1_total_income",
+        "prompt": "අද දින මුළු ආදායම (රුපියල් වලින්) කීයද? (12,500 + 8,500)",
+        "question_type": "numeric",
+        "options": [],
+        "expected_answer": "21000",
+        "hint": "උදෑසන සහ සවස විකුණුම් එකතු කරන්න."
+      },
+      {
+        "id": "q2_stock_vs_operating",
+        "prompt": "විදුලි බිල (රු. 2,500) කුමන වියදම් වර්ගයට අයත්ද?",
+        "question_type": "multiple_choice",
+        "options": ["Stock Purchase (තොග වියදම)", "Operating Expense (මෙහෙයුම් වියදම)", "Sales Revenue (ආදායම)"],
+        "expected_answer": "Operating Expense (මෙහෙයුම් වියදම)",
+        "hint": "වෙළඳසැල පවත්වාගෙන යාමට යන වියදම් මෙහෙයුම් වියදම් වේ."
+      },
+      {
+        "id": "q3_net_cash",
+        "prompt": "අද දින ශුද්ධ මුදල් ශේෂය (Net Cash = මුළු ආදායම - මුළු වියදම) රුපියල් කීයද?",
+        "question_type": "numeric",
+        "options": [],
+        "expected_answer": "8000",
+        "hint": "මුළු වියදම = 9,000 + 2,500 + 1,500 = 13,000."
+      }
+    ],
+    "expected_deliverables": ["මුළු ආදායම, වියදම් වර්ගීකරණය සහ ශුද්ධ ශේෂය නිවැරදිව සටහන් කිරීම"],
+    "rubric": [
+      {"criterion": "Total Income Calculation", "max_score": 30, "description": "Accurately sums morning and evening sales (21,000 LKR)."},
+      {"criterion": "Expense Categorization", "max_score": 40, "description": "Correctly distinguishes stock cost from operating utility expense."},
+      {"criterion": "Net Cash Balance & Explanation", "max_score": 30, "description": "Correctly computes net cash (8,000 LKR) and explains the steps."}
+    ],
+    "estimated_minutes": 15
+  },
+  "bookkeeping_remedial_si": {
+    "title": "පුනරීක්ෂණ අභ්‍යාසය: වියදම් වර්ගීකරණය (Guided Expense Sorting)",
+    "language": "si",
+    "difficulty": "foundational",
+    "is_remedial": true,
+    "target_skills": ["Expense Categorization"],
+    "learning_objectives": [
+      "තොග මිලදී ගැනීම් (Stock) සහ මෙහෙයුම් වියදම් (Operating Expenses) පහසුවෙන් වෙන්කර ගැනීම"
+    ],
+    "scenario_context": "පෙර අභ්‍යාසයේදී වියදම් වර්ගීකරණය පිළිබඳ තව ටිකක් පුහුණු වීම අවශ්‍ය විය. සරල උදාහරණ 2කින් නැවත උත්සාහ කරමු.",
+    "instructions": "පහත වියදම් දෙක නිවැරදි කාණ්ඩයට තෝරා කෙටි වාක්‍යයකින් හේතුව ලියන්න.",
+    "practice_material": [
+      {
+        "id": "r1_sugar_stock",
+        "prompt": "විකිණීම සඳහා සීනි කිලෝ 25ක් මිලදී ගැනීම (රු. 6,000) කුමන වියදමද?",
+        "question_type": "multiple_choice",
+        "options": ["Stock Purchase (තොග වියදම)", "Operating Expense (මෙහෙයුම් වියදම)"],
+        "expected_answer": "Stock Purchase (තොග වියදම)",
+        "hint": "පාරිභෝගිකයන්ට නැවත විකුණන භාණ්ඩ තොග වියදම් වේ."
+      },
+      {
+        "id": "r2_water_bill",
+        "prompt": "වෙළඳසැලේ ජල බිල ගෙවීම (රු. 1,200) කුමන වියදමද?",
+        "question_type": "multiple_choice",
+        "options": ["Stock Purchase (තොග වියදම)", "Operating Expense (මෙහෙයුම් වියදම)"],
+        "expected_answer": "Operating Expense (මෙහෙයුම් වියදම)",
+        "hint": "විදුලි, ජල සහ කුලී මෙහෙයුම් වියදම් වේ."
+      }
+    ],
+    "expected_deliverables": ["වියදම් කාණ්ඩ 2 නිවැරදිව හඳුනාගැනීම"],
+    "rubric": [
+      {"criterion": "Stock vs Operating Identification", "max_score": 70, "description": "Correctly classifies both items."},
+      {"criterion": "Learner Reflection", "max_score": 30, "description": "Explains briefly why stock differs from utility bills."}
+    ],
+    "estimated_minutes": 8
+  },
+  "bookkeeping_beginner_ta": {
+    "title": "யாழ்ப்பாணம் சில்லறைக் கடை தினசரி பணப் புத்தகம் (Daily Shop Cashbook)",
+    "language": "ta",
+    "difficulty": "beginner",
+    "is_remedial": false,
+    "target_skills": ["Daily Cashbook Recording", "Expense Categorization"],
+    "learning_objectives": [
+      "தினசரி வருமானம் மற்றும் செலவுகளை சரியாகப் பிரித்து அடையாளம் காணுதல்",
+      "சரக்கு கொள்முதல் மற்றும் இயக்கச் செலவுகளை வகைப்படுத்துதல்",
+      "தினசரி நிகர பண இருப்பை (Net Cash) கணக்கிடுதல்"
+    ],
+    "scenario_context": "யாழ்ப்பாணம் நகரத்தில் உள்ள 'வடக்கு ஸ்டோர்ஸ்' கடையின் இன்றைய பரிவர்த்தனைகள்: காலை விற்பனை ரூ. 12,500, மாலை விற்பனை ரூ. 8,500. அரிசி கொள்முதல் செலவு ரூ. 9,000, மின்சாரக் கட்டணம் ரூ. 2,500, கடை வாடகை முன்பணம் ரூ. 1,500.",
+    "instructions": "உங்கள் திறன்பேசியில் கீழே உள்ள 3 கணக்கீடுகளை நிறைவு செய்து சுருக்கமான விளக்கம் எழுதவும்.",
+    "practice_material": [
+      {
+        "id": "q1_total_income",
+        "prompt": "இன்றைய மொத்த வருமானம் (ரூபாயில்) எவ்வளவு? (12,500 + 8,500)",
+        "question_type": "numeric",
+        "options": [],
+        "expected_answer": "21000",
+        "hint": "காலை மற்றும் மாலை விற்பனையைக் கூட்டவும்."
+      },
+      {
+        "id": "q2_stock_vs_operating",
+        "prompt": "மின்சாரக் கட்டணம் (ரூ. 2,500) எந்த செலவு வகையைச் சேர்ந்தது?",
+        "question_type": "multiple_choice",
+        "options": ["Stock Purchase (சரக்கு கொள்முதல்)", "Operating Expense (இயக்கச் செலவு)", "Sales Revenue (விற்பனை வருமானம்)"],
+        "expected_answer": "Operating Expense (இயக்கச் செலவு)",
+        "hint": "கடையை நடத்தும் மாதாந்திர கட்டணங்கள் இயக்கச் செலவுகள் ஆகும்."
+      },
+      {
+        "id": "q3_net_cash",
+        "prompt": "இன்றைய நிகர பண இருப்பு (Net Cash = மொத்த வருமானம் - மொத்த செலவு) எவ்வளவு?",
+        "question_type": "numeric",
+        "options": [],
+        "expected_answer": "8000",
+        "hint": "மொத்த செலவு = 9,000 + 2,500 + 1,500 = 13,000."
+      }
+    ],
+    "expected_deliverables": ["மொத்த வருமானம், செலவு வகைப்படுத்தல் மற்றும் நிகர இருப்பு கணக்கீடு"],
+    "rubric": [
+      {"criterion": "Total Income Calculation", "max_score": 30, "description": "Accurately sums morning and evening sales (21,000 LKR)."},
+      {"criterion": "Expense Categorization", "max_score": 40, "description": "Correctly distinguishes stock cost from operating utility expense."},
+      {"criterion": "Net Cash Balance & Explanation", "max_score": 30, "description": "Correctly computes net cash (8,000 LKR) and explains the steps."}
+    ],
+    "estimated_minutes": 15
+  },
+  "bookkeeping_remedial_ta": {
+    "title": "வழிகாட்டப்பட்ட மீள்பயிற்சி: செலவு வகைப்படுத்தல் (Guided Expense Sorting)",
+    "language": "ta",
+    "difficulty": "foundational",
+    "is_remedial": true,
+    "target_skills": ["Expense Categorization"],
+    "learning_objectives": [
+      "சரக்கு கொள்முதல் (Stock) மற்றும் இயக்கச் செலவுகளை (Operating Expenses) எளிதாக வேறுபடுத்துதல்"
+    ],
+    "scenario_context": "முந்தைய பயிற்சியில் செலவு வகைப்படுத்தலில் கூடுதல் பயிற்சி தேவைப்பட்டது. இந்த 2 எளிய கேள்விகளை முயற்சிப்போம்.",
+    "instructions": "கீழே உள்ள இரண்டு செலவுகளை சரியான வகையில் தேர்ந்தெடுத்து சுருக்கமாக விளக்கவும்.",
+    "practice_material": [
+      {
+        "id": "r1_sugar_stock",
+        "prompt": "விற்பனைக்காக 25 கிலோ சீனி வாங்கியது (ரூ. 6,000) எந்த செலவு?",
+        "question_type": "multiple_choice",
+        "options": ["Stock Purchase (சரக்கு கொள்முதல்)", "Operating Expense (இயக்கச் செலவு)"],
+        "expected_answer": "Stock Purchase (சரக்கு கொள்முதல்)",
+        "hint": "வாடிக்கையாளருக்கு மீண்டும் விற்கப்படும் பொருட்கள் சரக்கு கொள்முதல் ஆகும்."
+      },
+      {
+        "id": "r2_water_bill",
+        "prompt": "கடையின் குடிநீர் கட்டணம் செலுத்தியது (ரூ. 1,200) எந்த செலவு?",
+        "question_type": "multiple_choice",
+        "options": ["Stock Purchase (சரக்கு கொள்முதல்)", "Operating Expense (இயக்கச் செலவு)"],
+        "expected_answer": "Operating Expense (இயக்கச் செலவு)",
+        "hint": "மின்சாரம், நீர் மற்றும் வாடகை இயக்கச் செலவுகள் ஆகும்."
+      }
+    ],
+    "expected_deliverables": ["இரண்டு செலவு வகைகளையும் சரியாக அடையாளம் காணுதல்"],
+    "rubric": [
+      {"criterion": "Stock vs Operating Identification", "max_score": 70, "description": "Correctly classifies both items."},
+      {"criterion": "Learner Reflection", "max_score": 30, "description": "Explains briefly why stock differs from utility bills."}
+    ],
+    "estimated_minutes": 8
+  },
+  "bookkeeping_beginner_en": {
+    "title": "SME Retail Shop Daily Cashbook & Expense Ledger",
+    "language": "en",
+    "difficulty": "beginner",
+    "is_remedial": false,
+    "target_skills": ["Daily Cashbook Recording", "Expense Categorization"],
+    "learning_objectives": [
+      "Separate daily cash inflows from business outflows",
+      "Categorize inventory stock purchases vs. operating utility expenses",
+      "Calculate daily Net Cash balance accurately"
+    ],
+    "scenario_context": "At 'Ruhunu Stores' in Matara today: Morning sales = LKR 12,500, Evening sales = LKR 8,500. Paid supplier for rice stock = LKR 9,000, CEB electricity bill = LKR 2,500, and shop rent advance = LKR 1,500.",
+    "instructions": "Complete the 3 cashbook checks on your device and write a short summary of how you calculated Net Cash.",
+    "practice_material": [
+      {
+        "id": "q1_total_income",
+        "prompt": "What is today's Total Cash Income (in LKR)? (12,500 + 8,500)",
+        "question_type": "numeric",
+        "options": [],
+        "expected_answer": "21000",
+        "hint": "Add morning and evening sales."
+      },
+      {
+        "id": "q2_stock_vs_operating",
+        "prompt": "Which category does the CEB electricity bill (LKR 2,500) belong to?",
+        "question_type": "multiple_choice",
+        "options": ["Stock Purchase", "Operating Expense", "Sales Revenue"],
+        "expected_answer": "Operating Expense",
+        "hint": "Utilities and rent keep the shop running (operating expenses)."
+      },
+      {
+        "id": "q3_net_cash",
+        "prompt": "What is today's Net Cash balance (Total Income - Total Expenses) in LKR?",
+        "question_type": "numeric",
+        "options": [],
+        "expected_answer": "8000",
+        "hint": "Total Expenses = 9,000 + 2,500 + 1,500 = 13,000."
+      }
+    ],
+    "expected_deliverables": ["Accurate total income, expense classification, and net cash balance"],
+    "rubric": [
+      {"criterion": "Total Income Calculation", "max_score": 30, "description": "Accurately sums morning and evening sales (21,000 LKR)."},
+      {"criterion": "Expense Categorization", "max_score": 40, "description": "Correctly distinguishes stock cost from operating utility expense."},
+      {"criterion": "Net Cash Balance & Explanation", "max_score": 30, "description": "Correctly computes net cash (8,000 LKR) and explains the steps."}
+    ],
+    "estimated_minutes": 15
+  },
+  "bookkeeping_remedial_en": {
+    "title": "Guided Practice: Sorting Stock vs. Operating Expenses",
+    "language": "en",
+    "difficulty": "foundational",
+    "is_remedial": true,
+    "target_skills": ["Expense Categorization"],
+    "learning_objectives": [
+      "Distinguish goods bought for resale (Stock) from monthly utility bills (Operating Expenses)"
+    ],
+    "scenario_context": "Let's practice classifying two simple shop transactions before returning to the full cashbook.",
+    "instructions": "Select the correct category for both items below and write one sentence explaining the difference.",
+    "practice_material": [
+      {
+        "id": "r1_sugar_stock",
+        "prompt": "Buying 25 kg of sugar for resale (LKR 6,000) is a:",
+        "question_type": "multiple_choice",
+        "options": ["Stock Purchase", "Operating Expense"],
+        "expected_answer": "Stock Purchase",
+        "hint": "Items resold to customers are stock purchases."
+      },
+      {
+        "id": "r2_water_bill",
+        "prompt": "Paying the shop's monthly water bill (LKR 1,200) is an:",
+        "question_type": "multiple_choice",
+        "options": ["Stock Purchase", "Operating Expense"],
+        "expected_answer": "Operating Expense",
+        "hint": "Utilities and rent are operating expenses."
+      }
+    ],
+    "expected_deliverables": ["Correct classification of both expense items"],
+    "rubric": [
+      {"criterion": "Stock vs Operating Identification", "max_score": 70, "description": "Correctly classifies both items."},
+      {"criterion": "Learner Reflection", "max_score": 30, "description": "Explains briefly why stock differs from utility bills."}
+    ],
+    "estimated_minutes": 8
+  },
+  "retail_data_analysis_en": {
+    "title": "Kandy Supermarket Weekly POS Sales & KPI Analysis",
+    "language": "en",
+    "difficulty": "applied",
+    "is_remedial": false,
+    "target_skills": ["Data Cleaning", "Retail KPI Calculation", "Executive Reporting"],
+    "learning_objectives": [
+      "Handle duplicate and null POS rows before aggregating revenue",
+      "Compute Average Basket Value (ABV) and Week-over-Week growth",
+      "Draft a concise manager insight brief"
+    ],
+    "scenario_context": "A Kandy supermarket chain exports 5 POS transactions: T1=LKR 4,200 (Groceries), T2=LKR 1,800 (Dairy), T3=LKR 4,200 (EXACT DUPLICATE of T1), T4=LKR 6,000 (Groceries), T5=NULL amount (voided receipt). Last week's clean total revenue was LKR 10,000.",
+    "instructions": "Clean the 5 records, calculate the 3 KPIs below, and write a brief manager summary noting your SQL/Python cleaning step and one business insight.",
+    "practice_material": [
+      {
+        "id": "b1_clean_revenue",
+        "prompt": "After removing duplicate T3 and voided T5, what is the clean total revenue (in LKR)?",
+        "question_type": "numeric",
+        "options": [],
+        "expected_answer": "12000",
+        "hint": "Sum T1 (4,200) + T2 (1,800) + T4 (6,000)."
+      },
+      {
+        "id": "b2_abv",
+        "prompt": "What is the Average Basket Value (Clean Revenue / Valid Transactions) in LKR?",
+        "question_type": "numeric",
+        "options": [],
+        "expected_answer": "4000",
+        "hint": "Divide 12,000 by 3 valid transactions."
+      },
+      {
+        "id": "b3_wow_growth",
+        "prompt": "What is the Week-over-Week revenue growth percentage compared to LKR 10,000? (number only)",
+        "question_type": "numeric",
+        "options": [],
+        "expected_answer": "20",
+        "hint": "((12,000 - 10,000) / 10,000) * 100."
+      }
+    ],
+    "expected_deliverables": [
+      "Clean revenue, Average Basket Value, and WoW % growth",
+      "Short SQL/Python cleaning note + 2-3 bullet manager takeaway"
+    ],
+    "rubric": [
+      {"criterion": "Data Cleaning Accuracy", "max_score": 35, "description": "Removes duplicate T3 and voided T5 cleanly (LKR 12,000)."},
+      {"criterion": "KPI Computation (ABV & WoW)", "max_score": 35, "description": "Correctly computes ABV (4,000 LKR) and WoW growth (+20%)."},
+      {"criterion": "Executive Summary & SQL/Python Approach", "max_score": 30, "description": "Clear, concise business insight and cleaning rationale."}
+    ],
+    "estimated_minutes": 25
+  },
+  "retail_data_remedial_en": {
+    "title": "Guided Practice: Removing Duplicate & Null Sales Rows",
+    "language": "en",
+    "difficulty": "beginner",
+    "is_remedial": true,
+    "target_skills": ["Data Cleaning", "Retail KPI Calculation"],
+    "learning_objectives": [
+      "Identify why duplicate and NULL rows distort revenue totals",
+      "Compute a clean average across valid transactions only"
+    ],
+    "scenario_context": "Let's simplify the dataset to 3 POS rows: R1=LKR 2,000, R2=LKR 4,000, R3=NULL (voided).",
+    "instructions": "Answer the two quick checks below and explain in one sentence how you filter NULL rows in SQL or pandas.",
+    "practice_material": [
+      {
+        "id": "rb1_clean_sum",
+        "prompt": "What is the clean total revenue (in LKR) excluding R3?",
+        "question_type": "numeric",
+        "options": [],
+        "expected_answer": "6000",
+        "hint": "Sum only R1 and R2."
+      },
+      {
+        "id": "rb2_clean_avg",
+        "prompt": "What is the Average Basket Value across the 2 valid rows (in LKR)?",
+        "question_type": "numeric",
+        "options": [],
+        "expected_answer": "3000",
+        "hint": "6,000 / 2."
+      }
+    ],
+    "expected_deliverables": ["Accurate clean sum and average + 1-line SQL/Python filter"],
+    "rubric": [
+      {"criterion": "Clean Sum & Average", "max_score": 70, "description": "Excludes NULL row before summing and averaging."},
+      {"criterion": "Filtering Explanation", "max_score": 30, "description": "States WHERE amount IS NOT NULL or dropna()."}
+    ],
+    "estimated_minutes": 10
+  },
+  "software_api_debugging_en": {
+    "title": "Colombo E-Commerce Order API Validation & Bug Triage",
+    "language": "en",
+    "difficulty": "applied",
+    "is_remedial": false,
+    "target_skills": ["API Input Validation", "Debugging", "Backend Logic"],
+    "learning_objectives": [
+      "Identify missing input validation in an order checkout payload",
+      "Select the proper HTTP status code for invalid client payloads",
+      "Compute accurate line-item totals after discount application"
+    ],
+    "scenario_context": "A Sri Lankan delivery app's POST /api/orders endpoint crashed when a user sent quantity=-2 for an item priced at LKR 1,500, and another valid order had 3 items at LKR 1,200 each with a flat LKR 400 promo discount.",
+    "instructions": "Complete the 3 engineering checks below and write a short code/logic note on how to guard the endpoint.",
+    "practice_material": [
+      {
+        "id": "s1_status_code",
+        "prompt": "Which HTTP status code should the API return when quantity <= 0?",
+        "question_type": "multiple_choice",
+        "options": ["200 OK", "400 Bad Request", "500 Internal Server Error"],
+        "expected_answer": "400 Bad Request",
+        "hint": "Client validation errors belong to the 4xx range (400/422)."
+      },
+      {
+        "id": "s2_net_order_total",
+        "prompt": "For the valid order (3 items x LKR 1,200 minus LKR 400 flat discount), what is the net payable total (in LKR)?",
+        "question_type": "numeric",
+        "options": [],
+        "expected_answer": "3200",
+        "hint": "(3 * 1,200) - 400."
+      }
+    ],
+    "expected_deliverables": [
+      "Correct HTTP status code and net order total",
+      "Concise validation rule (e.g., Pydantic ge=1 check) and edge-case note"
+    ],
+    "rubric": [
+      {"criterion": "HTTP Status & Validation Rule", "max_score": 40, "description": "Selects 400 Bad Request and rejects negative quantities."},
+      {"criterion": "Order Total Accuracy", "max_score": 30, "description": "Computes LKR 3,200 accurately."},
+      {"criterion": "Engineering Explanation", "max_score": 30, "description": "Explains schema validation and discount floor check."}
+    ],
+    "estimated_minutes": 20
+  },
+  "software_api_remedial_en": {
+    "title": "Guided Practice: Validating Positive Quantities in API Requests",
+    "language": "en",
+    "difficulty": "beginner",
+    "is_remedial": true,
+    "target_skills": ["API Input Validation"],
+    "learning_objectives": [
+      "Prevent negative or zero item quantities in order requests"
+    ],
+    "scenario_context": "Let's focus on a single order line: 2 items at LKR 1,000 each.",
+    "instructions": "Answer the two checks below and write one sentence explaining why quantity must be >= 1.",
+    "practice_material": [
+      {
+        "id": "sr1_valid_qty",
+        "prompt": "Which condition correctly validates item quantity?",
+        "question_type": "multiple_choice",
+        "options": ["quantity >= 1", "quantity < 0"],
+        "expected_answer": "quantity >= 1",
+        "hint": "An order must contain at least 1 item."
+      },
+      {
+        "id": "sr2_line_total",
+        "prompt": "What is the line total for 2 items at LKR 1,000 each (in LKR)?",
+        "question_type": "numeric",
+        "options": [],
+        "expected_answer": "2000",
+        "hint": "2 * 1,000."
+      }
+    ],
+    "expected_deliverables": ["Correct validation rule and line total"],
+    "rubric": [
+      {"criterion": "Validation Rule & Calculation", "max_score": 70, "description": "Both objective answers correct."},
+      {"criterion": "Explanation", "max_score": 30, "description": "Explains why negative quantities corrupt order totals."}
+    ],
+    "estimated_minutes": 10
+  }
+}

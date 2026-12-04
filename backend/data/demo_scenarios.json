@@ -1,0 +1,312 @@
+{
+  "demo_a_school_leaver": {
+    "label": "Demo A — Matara A/L Commerce School Leaver (Sinhala, Smartphone)",
+    "profile": {
+      "display_name": "නිමාලි (Nimali)",
+      "education_level": "school_leaver",
+      "al_stream": "Commerce",
+      "age_group": "18-20",
+      "district": "Matara",
+      "preferred_language": "si",
+      "available_device": "smartphone",
+      "internet_availability": "mobile_data_limited",
+      "weekly_hours": 6,
+      "existing_skills": ["Basic Arithmetic", "Sinhala Typing"],
+      "career_interests": ["Business Administration", "Bookkeeping", "SME Accounts"],
+      "career_goal": "ප්‍රායෝගික ගිණුම් තැබීමේ කුසලතා ඉගෙන ගෙන ව්‍යාපාර පරිපාලන ක්ෂේත්‍රයේ රැකියා මාර්ග සොයා ගැනීම"
+    },
+    "opportunity_analysis": {
+      "workflow_id": "wf-demo-a-001",
+      "operating_mode": "OFFLINE_DEMO",
+      "career_pathways": [
+        {
+          "title": "Accounts Assistant / SME Bookkeeper (NVQ Level 4 Pathway)",
+          "fit_summary": "A/L Commerce පසුබිම ව්‍යාපාර ගිණුම් තැබීමේ ප්‍රායෝගික පුහුණුවට ඉතා සුදුසුයි.",
+          "education_pathway": "NVQ Level 4 — Accounting Technician / AAT Sri Lanka Foundation",
+          "estimated_readiness": "foundational"
+        },
+        {
+          "title": "Junior Business Administration Trainee",
+          "fit_summary": "ස්මාර්ට්ෆෝන් මගින් දෛනික වියදම් වාර්තා සහ බිල්පත් කළමනාකරණය පුහුණු විය හැක.",
+          "education_pathway": "VTA / NAITA Business Administration Certificate",
+          "estimated_readiness": "foundational"
+        }
+      ],
+      "required_skills": [
+        "Daily Cashbook Recording",
+        "Expense Categorization",
+        "Simple Profit & Loss Calculation",
+        "Mobile Spreadsheet Basics"
+      ],
+      "skill_gaps": [
+        "Daily Cashbook Recording",
+        "Expense Categorization",
+        "Simple Profit & Loss Calculation"
+      ],
+      "matched_opportunities": [
+        {
+          "id": "opp-sample-matara-01",
+          "title": "Accounts Trainee — Local Retail & Wholesale SME (Sample)",
+          "organization": "Southern SME Training Network (Sample Listing)",
+          "category": "Entry-Level / Traineeship",
+          "district_or_remote": "Matara",
+          "education_requirements": ["G.C.E. A/L Commerce"],
+          "required_skills": ["Daily Cashbook Recording", "Expense Categorization", "Basic Arithmetic"],
+          "eligibility_constraints": ["School leaver aged 18+"],
+          "description": "Sample training opportunity demonstrating entry-level bookkeeping duties in a Matara retail business.",
+          "source_url": null,
+          "source_type": "LOCAL_DATASET",
+          "source_status": "SAMPLE",
+          "retrieved_at": "2026-11-21T10:00:00Z",
+          "last_verified_at": null,
+          "expires_at": null
+        }
+      ],
+      "eligibility_explanations": [
+        "Matches your A/L Commerce stream and Matara district location.",
+        "Smartphone-friendly practice missions selected due to limited mobile data."
+      ],
+      "missing_information": [
+        "Sample listing — verify real local openings through VTA/NAITA Matara or direct employer inquiry."
+      ],
+      "confidence_limitations": "Offline Demo Mode: uses curated SAMPLE pathway data, not live vacancies."
+    },
+    "initial_mission": {
+      "id": "mission-demo-a-01",
+      "profile_id": "profile-demo-a",
+      "workflow_id": "wf-demo-a-001",
+      "opportunity_id": "opp-sample-matara-01",
+      "parent_mission_id": null,
+      "title": "මාතර සිල්ලර වෙළඳසැලේ දෛනික මුදල් පොත (Daily Shop Cashbook)",
+      "language": "si",
+      "difficulty": "beginner",
+      "is_remedial": false,
+      "target_skills": ["Daily Cashbook Recording", "Expense Categorization"],
+      "learning_objectives": [
+        "දෛනික ආදායම සහ වියදම් නිවැරදිව වෙන්කර හඳුනාගැනීම",
+        "ව්‍යාපාරික තොග වියදම් සහ උපයෝගිතා වියදම් වර්ගීකරණය කිරීම",
+        "දෛනික ශුද්ධ මුදල් ශේෂය (Net Cash) ගණනය කිරීම"
+      ],
+      "scenario_context": "මාතර නගරයේ 'රුහුණු ස්ටෝර්ස්' කුඩා වෙළඳසැලේ අද දින ගනුදෙනු: උදෑසන විකුණුම් රු. 12,500, සවස විකුණුම් රු. 8,500. සැපයුම්කරුට සහල් තොග සඳහා ගෙවූ මුදල රු. 9,000, විදුලි බිල රු. 2,500, සහ කඩේ කුලී අත්තිකාරම රු. 1,500.",
+      "instructions": "ඔබේ ස්මාර්ට්ෆෝනයෙන් පහත ගණනය කිරීම් 3 සම්පූර්ණ කර කෙටි පැහැදිලි කිරීමක් ලියන්න.",
+      "practice_material": [
+        {
+          "id": "q1_total_income",
+          "prompt": "අද දින මුළු ආදායම (රුපියල් වලින්) කීයද? (12,500 + 8,500)",
+          "question_type": "numeric",
+          "options": [],
+          "expected_answer": "21000",
+          "hint": "උදෑසන සහ සවස විකුණුම් එකතු කරන්න."
+        },
+        {
+          "id": "q2_stock_vs_operating",
+          "prompt": "විදුලි බිල (රු. 2,500) කුමන වියදම් වර්ගයට අයත්ද?",
+          "question_type": "multiple_choice",
+          "options": ["Stock Purchase (තොග වියදම)", "Operating Expense (මෙහෙයුම් වියදම)", "Sales Revenue (ආදායම)"],
+          "expected_answer": "Operating Expense (මෙහෙයුම් වියදම)",
+          "hint": "වෙළඳසැල පවත්වාගෙන යාමට යන වියදම් මෙහෙයුම් වියදම් වේ."
+        },
+        {
+          "id": "q3_net_cash",
+          "prompt": "අද දින ශුද්ධ මුදල් ශේෂය (Net Cash = මුළු ආදායම - මුළු වියදම) රුපියල් කීයද?",
+          "question_type": "numeric",
+          "options": [],
+          "expected_answer": "8000",
+          "hint": "මුළු වියදම = 9,000 + 2,500 + 1,500 = 13,000."
+        }
+      ],
+      "expected_deliverables": [
+        "මුළු ආදායම, වියදම් වර්ගීකරණය සහ ශුද්ධ ශේෂය නිවැරදිව සටහන් කිරීම"
+      ],
+      "rubric": [
+        { "criterion": "Total Income Calculation", "max_score": 30, "description": "Accurately sums morning and evening sales (21,000 LKR)." },
+        { "criterion": "Expense Categorization", "max_score": 40, "description": "Correctly distinguishes stock cost from operating utility expense." },
+        { "criterion": "Net Cash Balance & Explanation", "max_score": 30, "description": "Correctly computes net cash (8,000 LKR) and explains the steps." }
+      ],
+      "resources": [
+        {
+          "title": "Simple Daily Cashbook Guide for Sri Lankan Small Shops",
+          "url": null,
+          "resource_type": "micro_lesson",
+          "language": "si",
+          "summary": "ආදායම (Cash In) සහ වියදම (Cash Out) තීරු දෙකක සටහන් කරන ආකාරය."
+        }
+      ],
+      "estimated_minutes": 15,
+      "status": "MISSION_READY",
+      "operating_mode": "OFFLINE_DEMO",
+      "created_at": "2026-11-21T10:01:00Z"
+    },
+    "remedial_mission": {
+      "id": "mission-demo-a-remedial-01",
+      "profile_id": "profile-demo-a",
+      "workflow_id": "wf-demo-a-001",
+      "opportunity_id": "opp-sample-matara-01",
+      "parent_mission_id": "mission-demo-a-01",
+      "title": "පුනරීක්ෂණ අභ්‍යාසය: වියදම් වර්ගීකරණය (Guided Expense Sorting)",
+      "language": "si",
+      "difficulty": "foundational",
+      "is_remedial": true,
+      "target_skills": ["Expense Categorization"],
+      "learning_objectives": [
+        "තොග මිලදී ගැනීම් (Stock) සහ මෙහෙයුම් වියදම් (Operating Expenses) පහසුවෙන් වෙන්කර ගැනීම"
+      ],
+      "scenario_context": "පෙර අභ්‍යාසයේදී වියදම් වර්ගීකරණය පිළිබඳ තව ටිකක් පුහුණු වීම අවශ්‍ය විය. සරල උදාහරණ 2කින් නැවත උත්සාහ කරමු.",
+      "instructions": "පහත වියදම් දෙක නිවැරදි කාණ්ඩයට තෝරන්න.",
+      "practice_material": [
+        {
+          "id": "r1_sugar_stock",
+          "prompt": "විකිණීම සඳහා සීනි කිලෝ 25ක් මිලදී ගැනීම (රු. 6,000) කුමන වියදමද?",
+          "question_type": "multiple_choice",
+          "options": ["Stock Purchase (තොග වියදම)", "Operating Expense (මෙහෙයුම් වියදම)"],
+          "expected_answer": "Stock Purchase (තොග වියදම)",
+          "hint": "පාරිභෝගිකයන්ට නැවත විකුණන භාණ්ඩ තොග වියදම් වේ."
+        },
+        {
+          "id": "r2_water_bill",
+          "prompt": "වෙළඳසැලේ ජල බිල ගෙවීම (රු. 1,200) කුමන වියදමද?",
+          "question_type": "multiple_choice",
+          "options": ["Stock Purchase (තොග වියදම)", "Operating Expense (මෙහෙයුම් වියදම)"],
+          "expected_answer": "Operating Expense (මෙහෙයුම් වියදම)",
+          "hint": "විදුලි, ජල සහ කුලී මෙහෙයුම් වියදම් වේ."
+        }
+      ],
+      "expected_deliverables": ["වියදම් කාණ්ඩ 2 නිවැරදිව හඳුනාගැනීම"],
+      "rubric": [
+        { "criterion": "Stock vs Operating Identification", "max_score": 70, "description": "Correctly classifies both items." },
+        { "criterion": "Learner Reflection", "max_score": 30, "description": "Explains in 1 sentence why stock differs from utility bills." }
+      ],
+      "resources": [],
+      "estimated_minutes": 8,
+      "status": "MISSION_READY",
+      "operating_mode": "OFFLINE_DEMO",
+      "created_at": "2026-11-21T10:05:00Z"
+    }
+  },
+  "demo_b_university_student": {
+    "label": "Demo B — Kandy IT Undergraduate (English, Laptop, Data Analyst Intern)",
+    "profile": {
+      "display_name": "Kasun",
+      "education_level": "undergraduate",
+      "al_stream": "Physical Science",
+      "age_group": "21-24",
+      "district": "Kandy",
+      "preferred_language": "en",
+      "available_device": "laptop",
+      "internet_availability": "reliable_broadband",
+      "weekly_hours": 10,
+      "existing_skills": ["Python", "SQL"],
+      "career_interests": ["Data Analytics", "Business Intelligence"],
+      "career_goal": "Land a Data Analyst internship in Sri Lanka"
+    },
+    "sample_pasted_job_description": "Retail Data Analyst Intern (6 Months, Colombo / Hybrid). Looking for an IT or Statistics undergraduate with Python and SQL fundamentals. Responsibilities: clean weekly supermarket POS CSV exports, calculate revenue growth and basket size KPIs, identify slow-moving SKUs, and present a concise 3-bullet summary for store managers.",
+    "opportunity_analysis": {
+      "workflow_id": "wf-demo-b-001",
+      "operating_mode": "OFFLINE_DEMO",
+      "career_pathways": [
+        {
+          "title": "Junior Data Analyst / Retail BI Intern",
+          "fit_summary": "Your Python and SQL background covers core technical prerequisites; focus on retail KPI modeling and executive storytelling.",
+          "education_pathway": "BSc IT Industrial Training / Internship Track",
+          "estimated_readiness": "developing"
+        }
+      ],
+      "required_skills": ["Python", "SQL", "Data Cleaning", "Retail KPI Calculation", "Executive Reporting"],
+      "skill_gaps": ["Data Cleaning", "Retail KPI Calculation", "Executive Reporting"],
+      "matched_opportunities": [
+        {
+          "id": "opp-demo-b-pasted",
+          "title": "Retail Data Analyst Intern",
+          "organization": "User-Provided Listing",
+          "category": "Internship",
+          "district_or_remote": "Colombo / Hybrid",
+          "education_requirements": ["IT or Statistics Undergraduate"],
+          "required_skills": ["Python", "SQL", "Data Cleaning", "Retail KPI Calculation", "Executive Reporting"],
+          "eligibility_constraints": ["Currently enrolled undergraduate", "6-month availability"],
+          "description": "Clean weekly supermarket POS CSV exports, calculate revenue growth and basket size KPIs, and present concise summaries for store managers.",
+          "source_url": null,
+          "source_type": "USER_PASTED",
+          "source_status": "USER_PROVIDED",
+          "retrieved_at": "2026-11-21T10:10:00Z",
+          "last_verified_at": null,
+          "expires_at": null
+        }
+      ],
+      "eligibility_explanations": [
+        "Matches your IT undergraduate status and existing Python + SQL skills.",
+        "Hybrid arrangement is feasible from Kandy with planned Colombo travel."
+      ],
+      "missing_information": [
+        "Application deadline and monthly internship allowance were not specified in the pasted description."
+      ],
+      "confidence_limitations": "Extracted from user-pasted text (USER_PROVIDED). Verify directly with the employer."
+    },
+    "initial_mission": {
+      "id": "mission-demo-b-01",
+      "profile_id": "profile-demo-b",
+      "workflow_id": "wf-demo-b-001",
+      "opportunity_id": "opp-demo-b-pasted",
+      "parent_mission_id": null,
+      "title": "Kandy Supermarket Weekly POS Sales & KPI Analysis",
+      "language": "en",
+      "difficulty": "applied",
+      "is_remedial": false,
+      "target_skills": ["Data Cleaning", "Retail KPI Calculation", "Executive Reporting"],
+      "learning_objectives": [
+        "Handle duplicate/null POS rows before aggregating revenue",
+        "Compute Average Basket Value (ABV) and Week-over-Week growth",
+        "Draft a concise 3-point manager insight brief"
+      ],
+      "scenario_context": "A Kandy supermarket chain exports 5 POS transactions: T1=LKR 4,200 (Groceries), T2=LKR 1,800 (Dairy), T3=LKR 4,200 (EXACT DUPLICATE of T1), T4=LKR 6,000 (Groceries), T5=NULL amount (voided receipt). Last week's clean total revenue was LKR 10,000.",
+      "instructions": "Clean the 5 records, calculate the 3 KPIs below, and write a brief manager summary recommending one action.",
+      "practice_material": [
+        {
+          "id": "b1_clean_revenue",
+          "prompt": "After removing duplicate T3 and voided T5, what is the clean total revenue (in LKR)?",
+          "question_type": "numeric",
+          "options": [],
+          "expected_answer": "12000",
+          "hint": "Sum T1 (4,200) + T2 (1,800) + T4 (6,000)."
+        },
+        {
+          "id": "b2_abv",
+          "prompt": "What is the Average Basket Value (Clean Revenue / Valid Transactions) in LKR?",
+          "question_type": "numeric",
+          "options": [],
+          "expected_answer": "4000",
+          "hint": "Divide 12,000 by 3 valid transactions."
+        },
+        {
+          "id": "b3_wow_growth",
+          "prompt": "What is the Week-over-Week revenue growth percentage compared to LKR 10,000? (number only, e.g. 20)",
+          "question_type": "numeric",
+          "options": [],
+          "expected_answer": "20",
+          "hint": "((12,000 - 10,000) / 10,000) * 100."
+        }
+      ],
+      "expected_deliverables": [
+        "Clean revenue, Average Basket Value, and WoW % growth",
+        "Short SQL/Python cleaning note + 2-3 bullet manager takeaway"
+      ],
+      "rubric": [
+        { "criterion": "Data Cleaning Accuracy", "max_score": 35, "description": "Removes duplicate T3 and voided T5 cleanly (LKR 12,000)." },
+        { "criterion": "KPI Computation (ABV & WoW)", "max_score": 35, "description": "Correctly computes ABV (4,000 LKR) and WoW growth (+20%)." },
+        { "criterion": "Executive Summary & SQL/Python Approach", "max_score": 30, "description": "Clear, concise business insight and cleaning rationale." }
+      ],
+      "resources": [
+        {
+          "title": "SQL Deduplication & Retail KPI Cheat Sheet",
+          "url": null,
+          "resource_type": "cheatsheet",
+          "language": "en",
+          "summary": "Using DISTINCT / ROW_NUMBER() and WHERE amount IS NOT NULL before KPI aggregation."
+        }
+      ],
+      "estimated_minutes": 25,
+      "status": "MISSION_READY",
+      "operating_mode": "OFFLINE_DEMO",
+      "created_at": "2026-11-21T10:11:00Z"
+    }
+  }
+}
